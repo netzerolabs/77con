@@ -4,8 +4,8 @@ const inventory = [
     "name": "Cồn Dơi",
     "ward": "Xã Tân Phú",
     "river": "Tiền",
-    "lat": 10.308611,
-    "lon": 106.2225,
+    "lat": 10.307595,
+    "lon": 106.224285,
     "area": true,
     "ha": 75,
     "pop": 600,
@@ -15,15 +15,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://baovinhlong.com.vn/xa-hoi/du-lich/202612/tinh-huong-den-xac-lap-ky-luc-dia-phuong-co-nhieu-con-nhat-viet-nam-3523aca/"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.30861111,
+    "vn_lon": 106.2225,
+    "crs_source": "VN-2000"
   },
   {
     "id": 2,
     "name": "Cồn Lác",
     "ward": "Xã Tân Phú",
     "river": "Tiền",
-    "lat": 10.307778,
-    "lon": 106.213333,
+    "lat": 10.306762,
+    "lon": 106.215118,
     "area": true,
     "ha": 23,
     "pop": 18,
@@ -33,15 +38,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://bentretourism.vn/vi/detailnews/?id=about_47&t=he-thong-con-bai-tren-day-song-tien"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.30777778,
+    "vn_lon": 106.21333333,
+    "crs_source": "VN-2000"
   },
   {
     "id": 3,
     "name": "Cồn Phú Lễ",
     "ward": "Xã Phú Túc",
     "river": "Tiền",
-    "lat": 10.318333,
-    "lon": 106.261944,
+    "lat": 10.317317,
+    "lon": 106.263729,
     "area": false,
     "ha": null,
     "pop": null,
@@ -50,15 +60,20 @@ const inventory = [
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.31833333,
+    "vn_lon": 106.26194444,
+    "crs_source": "VN-2000"
   },
   {
     "id": 4,
     "name": "Cồn Thôn Đại",
     "ward": "Xã Phú Túc",
     "river": "Tiền",
-    "lat": 10.319444,
-    "lon": 106.270833,
+    "lat": 10.318428,
+    "lon": 106.272618,
     "area": false,
     "ha": null,
     "pop": null,
@@ -67,15 +82,20 @@ const inventory = [
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.31944444,
+    "vn_lon": 106.27083333,
+    "crs_source": "VN-2000"
   },
   {
     "id": 5,
     "name": "Cồn Tân Mỹ",
     "ward": "Xã Phú Túc",
     "river": "Tiền",
-    "lat": 10.323611,
-    "lon": 106.281389,
+    "lat": 10.322595,
+    "lon": 106.283174,
     "area": false,
     "ha": 116,
     "pop": null,
@@ -85,15 +105,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://bentretourism.vn/vi/detailnews/?id=about_47&t=he-thong-con-bai-tren-day-song-tien"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.32361111,
+    "vn_lon": 106.28138889,
+    "crs_source": "VN-2000"
   },
   {
     "id": 6,
     "name": "Cồn Bổn Thôn",
     "ward": "Xã Phú Túc",
     "river": "Tiền",
-    "lat": 10.318333,
-    "lon": 106.284444,
+    "lat": 10.317317,
+    "lon": 106.286229,
     "area": false,
     "ha": null,
     "pop": null,
@@ -102,15 +127,20 @@ const inventory = [
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.31833333,
+    "vn_lon": 106.28444444,
+    "crs_source": "VN-2000"
   },
   {
     "id": 7,
     "name": "Cồn Phụng",
     "ward": "Xã Phú Túc",
     "river": "Tiền",
-    "lat": 10.333056,
-    "lon": 106.348611,
+    "lat": 10.332039,
+    "lon": 106.350396,
     "area": false,
     "ha": 50,
     "pop": null,
@@ -121,7 +151,12 @@ const inventory = [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://vietnamtourism.vn/index.php/tourism/items/1655",
       "https://cdt.gov.vn/data/con-phung"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.33305556,
+    "vn_lon": 106.34861111,
+    "crs_source": "VN-2000"
   },
   {
     "id": 8,
@@ -139,7 +174,10 @@ const inventory = [
     "urls": [
       "https://mapcarta.com/vi/W26787706",
       "https://baoduyentourist.com/vi/tin-tuc/du-lich-ben-tre/nhung-dia-diem-du-lich-o-ben-tre-71.html"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 9,
@@ -157,15 +195,18 @@ const inventory = [
     "urls": [
       "https://mapcarta.com/W26787710",
       "https://baovinhlong.com.vn/xa-hoi/du-lich/202612/ve-tam-hiep-kham-pha-mien-que-3-con-2e25425/"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 10,
     "name": "Cồn Thới Trung",
     "ward": "Xã Thạnh Trị / Xã Bình Đại",
     "river": "Tiền",
-    "lat": 10.231667,
-    "lon": 106.670833,
+    "lat": 10.230648,
+    "lon": 106.672616,
     "area": false,
     "ha": 201.43,
     "pop": null,
@@ -175,15 +216,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://tctph.vinhlong.gov.vn/bentre/khoa-xay-dung-dang-voi-cong-tac-nghien-cuu-thuc-te-vung-dat-moi-con-thoi-trung"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.23166667,
+    "vn_lon": 106.67083333,
+    "crs_source": "VN-2000"
   },
   {
     "id": 11,
     "name": "Cồn Phú Phong",
     "ward": "Xã Tiên Thủy",
     "river": "Ba Lai",
-    "lat": 10.287778,
-    "lon": 106.226111,
+    "lat": 10.286762,
+    "lon": 106.227896,
     "area": true,
     "ha": null,
     "pop": null,
@@ -193,15 +239,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://bentretourism.vn/vi/detailnews/?id=about_46&t=he-thong-con-tren-song-ba-lai"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.28777778,
+    "vn_lon": 106.22611111,
+    "crs_source": "VN-2000"
   },
   {
     "id": 12,
     "name": "Cồn Phú Long",
     "ward": "Xã Thạnh Trị",
     "river": "Ba Lai",
-    "lat": 10.178889,
-    "lon": 106.614167,
+    "lat": 10.177871,
+    "lon": 106.61595,
     "area": true,
     "ha": null,
     "pop": null,
@@ -212,7 +263,12 @@ const inventory = [
       "https://bentretourism.vn/vi/detailnews/?id=about_46&t=he-thong-con-tren-song-ba-lai",
       "https://tintucmientay.baoangiang.com.vn/ben-tre-phat-trien-do-thi-va-du-lich-bien-a361993.html",
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.17888889,
+    "vn_lon": 106.61416667,
+    "crs_source": "VN-2000"
   },
   {
     "id": 13,
@@ -231,7 +287,10 @@ const inventory = [
       "https://mapcarta.com/vi/W26776810",
       "https://congan.vinhlong.gov.vn/guong-nguoi-tot-viec-tot/cong-an-xa-cho-lach-tich-cuc-ho-tro-nguoi-dan-sau-su-co-sat-lo-de-con-cai-ga-7127.html",
       "https://bentretourism.vn/en/detailnews/?id=about_44&t=he-thong-con-bai-tren-song-ham-luong"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 14,
@@ -249,15 +308,18 @@ const inventory = [
     "urls": [
       "https://mapcarta.com/vi/15529518",
       "https://bentretourism.vn/vi/detailnews/?id=about_44&t=he-thong-con-bai-tren-song-ham-luong"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 15,
     "name": "Cồn Khánh Hội",
     "ward": "Xã Tân Phú / Xã Tiên Thủy",
     "river": "Hàm Luông",
-    "lat": 10.256389,
-    "lon": 106.228889,
+    "lat": 10.255373,
+    "lon": 106.230673,
     "area": true,
     "ha": 900,
     "pop": null,
@@ -267,15 +329,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://bentretourism.vn/vi/detailnews/?id=about_44&t=he-thong-con-bai-tren-song-ham-luong"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.25638889,
+    "vn_lon": 106.22888889,
+    "crs_source": "VN-2000"
   },
   {
     "id": 16,
     "name": "Cồn Long Thành",
     "ward": "Phường An Hội",
     "river": "Hàm Luông",
-    "lat": 10.194444,
-    "lon": 106.363333,
+    "lat": 10.193427,
+    "lon": 106.365117,
     "area": false,
     "ha": null,
     "pop": null,
@@ -285,15 +352,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://bentretourism.vn/vi/detailnews/?id=about_44&t=he-thong-con-bai-tren-song-ham-luong"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.19444444,
+    "vn_lon": 106.36333333,
+    "crs_source": "VN-2000"
   },
   {
     "id": 17,
     "name": "Cồn Đeo",
     "ward": "Xã Phước Long",
     "river": "Hàm Luông",
-    "lat": 10.171111,
-    "lon": 106.366667,
+    "lat": 10.170094,
+    "lon": 106.36845,
     "area": false,
     "ha": null,
     "pop": null,
@@ -303,15 +375,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://1thegioi.vn/bai-2-dan-lo-lang-khi-cat-tac-thay-nhau-rut-ruot-cac-con-bai-giua-song-ham-luong-61500.html"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.17111111,
+    "vn_lon": 106.36666667,
+    "crs_source": "VN-2000"
   },
   {
     "id": 18,
     "name": "Cồn Ốc",
     "ward": "Xã Phước Long",
     "river": "Hàm Luông",
-    "lat": 10.136111,
-    "lon": 106.389444,
+    "lat": 10.135094,
+    "lon": 106.391228,
     "area": false,
     "ha": 647,
     "pop": null,
@@ -321,15 +398,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://vietnamtourism.vn/index.php/news/items/10569"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.13611111,
+    "vn_lon": 106.38944444,
+    "crs_source": "VN-2000"
   },
   {
     "id": 19,
     "name": "Cồn Linh",
     "ward": "Xã Tân Hào",
     "river": "Hàm Luông",
-    "lat": 10.105,
-    "lon": 106.416667,
+    "lat": 10.103983,
+    "lon": 106.41845,
     "area": false,
     "ha": null,
     "pop": null,
@@ -339,15 +421,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://1thegioi.vn/bai-2-dan-lo-lang-khi-cat-tac-thay-nhau-rut-ruot-cac-con-bai-giua-song-ham-luong-61500.html"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.105,
+    "vn_lon": 106.41666667,
+    "crs_source": "VN-2000"
   },
   {
     "id": 20,
     "name": "Cồn Lá",
     "ward": "Xã Tân Hào",
     "river": "Hàm Luông",
-    "lat": 10.076944,
-    "lon": 106.443056,
+    "lat": 10.075927,
+    "lon": 106.444838,
     "area": false,
     "ha": null,
     "pop": null,
@@ -357,7 +444,12 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://1thegioi.vn/bai-2-dan-lo-lang-khi-cat-tac-thay-nhau-rut-ruot-cac-con-bai-giua-song-ham-luong-61500.html"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.07694444,
+    "vn_lon": 106.44305556,
+    "crs_source": "VN-2000"
   },
   {
     "id": 21,
@@ -375,15 +467,18 @@ const inventory = [
     "urls": [
       "https://mapcarta.com/15513214",
       "https://dlbentre.blogspot.com/2020/10/?m=0"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 22,
     "name": "Cồn Cái Cáo",
     "ward": "Xã Phú Phụng",
     "river": "Cổ Chiên",
-    "lat": 10.257222,
-    "lon": 106.050278,
+    "lat": 10.256207,
+    "lon": 106.052063,
     "area": false,
     "ha": null,
     "pop": null,
@@ -393,15 +488,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://www.qdnd.vn/kinh-te/cac-van-de/tran-dia-ngam-tren-song-co-chien-375240"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.25722222,
+    "vn_lon": 106.05027778,
+    "crs_source": "VN-2000"
   },
   {
     "id": 23,
     "name": "Cồn Phú Bình",
     "ward": "Xã Phú Phụng",
     "river": "Cổ Chiên",
-    "lat": 10.253889,
-    "lon": 106.056111,
+    "lat": 10.252874,
+    "lon": 106.057896,
     "area": true,
     "ha": 36,
     "pop": null,
@@ -411,7 +511,12 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://tepbac.com/tin-tuc/full/lay-dat-du-an-du-lich-de-nuoi-ca-tra-22920.html"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.25388889,
+    "vn_lon": 106.05611111,
+    "crs_source": "VN-2000"
   },
   {
     "id": 24,
@@ -429,15 +534,18 @@ const inventory = [
     "urls": [
       "https://mapcarta.com/W26776101",
       "https://bentretourism.vn/en/detailnews/?id=about_49&t=ve-dep-con-noi-tren-dong-co-chien"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 25,
     "name": "Cồn Kiến",
     "ward": "Xã Vĩnh Thành",
     "river": "Cổ Chiên",
-    "lat": 10.203611,
-    "lon": 106.147222,
+    "lat": 10.202595,
+    "lon": 106.149007,
     "area": false,
     "ha": 84,
     "pop": null,
@@ -447,15 +555,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://bentretourism.vn/ja/detailnews/?id=about_49&t=ve-dep-con-noi-tren-dong-co-chien"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.20361111,
+    "vn_lon": 106.14722222,
+    "crs_source": "VN-2000"
   },
   {
     "id": 26,
     "name": "Cồn Bùn",
     "ward": "Xã Vĩnh Thành",
     "river": "Cổ Chiên",
-    "lat": 10.195833,
-    "lon": 106.160833,
+    "lat": 10.194818,
+    "lon": 106.162618,
     "area": false,
     "ha": null,
     "pop": null,
@@ -464,15 +577,20 @@ const inventory = [
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.19583333,
+    "vn_lon": 106.16083333,
+    "crs_source": "VN-2000"
   },
   {
     "id": 27,
     "name": "Cồn Lát",
     "ward": "Xã Vĩnh Thành",
     "river": "Cổ Chiên",
-    "lat": 10.181667,
-    "lon": 106.172222,
+    "lat": 10.180651,
+    "lon": 106.174006,
     "area": false,
     "ha": 90,
     "pop": null,
@@ -482,15 +600,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://bentretourism.vn/ja/detailnews/?id=about_49&t=ve-dep-con-noi-tren-dong-co-chien"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.18166667,
+    "vn_lon": 106.17222222,
+    "crs_source": "VN-2000"
   },
   {
     "id": 28,
     "name": "Cồn Thanh Long",
     "ward": "Xã Quới Thiện",
     "river": "Cổ Chiên",
-    "lat": 10.162222,
-    "lon": 106.173611,
+    "lat": 10.161206,
+    "lon": 106.175395,
     "area": false,
     "ha": 41.9,
     "pop": 20,
@@ -501,15 +624,20 @@ const inventory = [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-19-2017-TT-BTNMTdia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Vinh-Long-359827.aspx",
       "https://baovinhlong.com.vn/xa-hoi/202605/doan-khao-sat-cua-thuong-truc-hdnd-khao-sat-tinh-hinh-sat-lo-tai-xa-quoi-thien-3a12024/",
       "https://vnexpress.net/con-50-ha-o-mien-tay-teo-dan-vi-sat-lo-5103926.html"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Vĩnh Long",
+    "vn_lat": 10.16222222,
+    "vn_lon": 106.17361111,
+    "crs_source": "VN-2000"
   },
   {
     "id": 29,
     "name": "Cồn Hô",
     "ward": "Xã Nhị Long",
     "river": "Cổ Chiên",
-    "lat": 10.072778,
-    "lon": 106.253611,
+    "lat": 10.071761,
+    "lon": 106.255394,
     "area": false,
     "ha": 27.5,
     "pop": 40,
@@ -521,7 +649,12 @@ const inventory = [
       "https://baovinhlong.com.vn/xa-hoi/du-lich/202612/tinh-huong-den-xac-lap-ky-luc-dia-phuong-co-nhieu-con-nhat-viet-nam-3523aca/",
       "https://www.researchgate.net/profile/Hoang-Tien-Nguyen-2/publication/369999793_Green_Economics_and_Renewable_Energy_Sector_in_Vietnam/links/6438b571609c170a131350ad/Green-Economics-and-Renewable-Energy-Sector-in-Vietnam.pdf#page=143",
       "https://bvhttdl.gov.vn/Pages/chi-tiet.aspx?url=%2Ftra-vinh-ra-mat-diem-du-lich-sinh-thai-dua-vao-cong-dong-con-ho-20201027084025213.htm"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 10.07277778,
+    "vn_lon": 106.25361111,
+    "crs_source": "VN-2000"
   },
   {
     "id": 30,
@@ -540,15 +673,18 @@ const inventory = [
       "https://mapcarta.com/W26776347",
       "https://baoduyentourist.com/vi/tin-tuc/du-lich-ben-tre/tiem-nang-du-lich-con-thanh-long-130.html",
       "https://baovinhlong.com.vn/xa-hoi/du-lich/202612/tinh-huong-den-xac-lap-ky-luc-dia-phuong-co-nhieu-con-nhat-viet-nam-3523aca/"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 31,
     "name": "Cồn Dung",
     "ward": "Xã Thành Thới",
     "river": "Cổ Chiên",
-    "lat": 10.026944,
-    "lon": 106.331389,
+    "lat": 10.025928,
+    "lon": 106.333172,
     "area": false,
     "ha": null,
     "pop": null,
@@ -557,15 +693,20 @@ const inventory = [
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.02694444,
+    "vn_lon": 106.33138889,
+    "crs_source": "VN-2000"
   },
   {
     "id": 32,
     "name": "Cồn Bần",
     "ward": "Xã Thành Thới",
     "river": "Cổ Chiên",
-    "lat": 10.017778,
-    "lon": 106.339444,
+    "lat": 10.016761,
+    "lon": 106.341227,
     "area": false,
     "ha": null,
     "pop": null,
@@ -574,15 +715,20 @@ const inventory = [
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.01777778,
+    "vn_lon": 106.33944444,
+    "crs_source": "VN-2000"
   },
   {
     "id": 33,
     "name": "Cồn Thủy Tiên",
     "ward": "Phường Long Đức",
     "river": "Cổ Chiên",
-    "lat": 9.983611,
-    "lon": 106.359167,
+    "lat": 9.982594,
+    "lon": 106.360949,
     "area": false,
     "ha": null,
     "pop": null,
@@ -593,7 +739,12 @@ const inventory = [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx",
       "https://baocantho.com.vn/kham-pha-du-lich-xanh-miet-con-tra-vinh-a172369.html",
       "https://hcmuaf.edu.vn/giangvien/data/nguyenvantrai/7-Quy%20hoach%20tinh%20Tra%20Vinh.pdf#page=36"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.98361111,
+    "vn_lon": 106.35916667,
+    "crs_source": "VN-2000"
   },
   {
     "id": 34,
@@ -611,15 +762,18 @@ const inventory = [
     "urls": [
       "https://mapcarta.com/15516004",
       "https://baocantho.com.vn/kham-pha-du-lich-xanh-miet-con-tra-vinh-a172369.html"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 35,
     "name": "Cồn Nạn",
     "ward": "Xã Hòa Minh",
     "river": "Cổ Chiên",
-    "lat": 9.9325,
-    "lon": 106.413889,
+    "lat": 9.931483,
+    "lon": 106.415671,
     "area": false,
     "ha": null,
     "pop": null,
@@ -628,15 +782,20 @@ const inventory = [
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.9325,
+    "vn_lon": 106.41388889,
+    "crs_source": "VN-2000"
   },
   {
     "id": 36,
     "name": "Cồn Chim",
     "ward": "Xã Hòa Minh",
     "river": "Cổ Chiên",
-    "lat": 9.92,
-    "lon": 106.423056,
+    "lat": 9.918983,
+    "lon": 106.424838,
     "area": false,
     "ha": 60,
     "pop": 220,
@@ -647,15 +806,20 @@ const inventory = [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx",
       "https://doanubndvinhlong.vn/diem-du-lich-cong-dong-con-chim/",
       "https://baovinhlong.com.vn/xa-hoi/du-lich/202612/tinh-huong-den-xac-lap-ky-luc-dia-phuong-co-nhieu-con-nhat-viet-nam-3523aca/"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.92,
+    "vn_lon": 106.42305556,
+    "crs_source": "VN-2000"
   },
   {
     "id": 37,
     "name": "Cồn Phụng",
     "ward": "Xã Long Hòa",
     "river": "Cổ Chiên",
-    "lat": 9.878333,
-    "lon": 106.473889,
+    "lat": 9.877316,
+    "lon": 106.475671,
     "area": false,
     "ha": 300,
     "pop": 415,
@@ -666,15 +830,20 @@ const inventory = [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx",
       "https://baocantho.com.vn/kham-pha-du-lich-xanh-miet-con-tra-vinh-a172369.html",
       "https://evnspc.vn/bai-viet/ARTICLE17120014/trien-khai-cong-trinh-cap-dien-cho-cac-ho-dan-thuoc-con-phung-va-con-an-loc-tinh-tra-vinh?ArticleID=F02WEB-202411-0000000000005"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.87833333,
+    "vn_lon": 106.47388889,
+    "crs_source": "VN-2000"
   },
   {
     "id": 38,
     "name": "Cồn Sừng",
     "ward": "Phường Cái Vồn / Xã Lục Sỹ Thành",
     "river": "Hậu",
-    "lat": 9.985833,
-    "lon": 105.877222,
+    "lat": 9.984819,
+    "lon": 105.879006,
     "area": false,
     "ha": null,
     "pop": null,
@@ -683,7 +852,12 @@ const inventory = [
     "note": "Địa danh được liệt kê ở cả Mỹ Hòa và Phú Thành cũ.",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-19-2017-TT-BTNMTdia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Vinh-Long-359827.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Vĩnh Long",
+    "vn_lat": 9.98583333,
+    "vn_lon": 105.87722222,
+    "crs_source": "VN-2000"
   },
   {
     "id": 39,
@@ -701,15 +875,18 @@ const inventory = [
     "urls": [
       "https://mapcarta.com/15495214",
       "https://portal.vinhlong.gov.vn/portal/wpvannghecuulong/vannghecuulong/page/xemtin.cpx?item=619c5db49332506079227273"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Vĩnh Long",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 40,
     "name": "Cồn nổi Ấp Kinh Đào",
     "ward": "Xã Lục Sỹ Thành",
     "river": "Hậu",
-    "lat": 9.918611,
-    "lon": 105.952222,
+    "lat": 9.917596,
+    "lon": 105.954005,
     "area": false,
     "ha": null,
     "pop": null,
@@ -718,15 +895,20 @@ const inventory = [
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-19-2017-TT-BTNMTdia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Vinh-Long-359827.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Vĩnh Long",
+    "vn_lat": 9.91861111,
+    "vn_lon": 105.95222222,
+    "crs_source": "VN-2000"
   },
   {
     "id": 41,
     "name": "Cồn Tân Quy",
     "ward": "Xã An Phú Tân / Xã Trà Ôn",
     "river": "Hậu",
-    "lat": 9.899167,
-    "lon": 105.979722,
+    "lat": 9.898152,
+    "lon": 105.981505,
     "area": false,
     "ha": 929,
     "pop": null,
@@ -738,7 +920,12 @@ const inventory = [
       "https://www.nguoiduatin.vn/tran-tro-cu-lao-song-hau-ky-1-20481344.htm",
       "https://www.vacne.org.vn/tran-tro-cu-lao-song-hau-%E2%80%93-ky-1/210754.html",
       "https://vtv.vn/vtv9/tra-vinh-niem-vui-co-duong-giao-thong-cua-nguoi-dan-xu-cu-lao-20200827090137933.htm"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh / Vĩnh Long",
+    "vn_lat": 9.89916667,
+    "vn_lon": 105.97972222,
+    "crs_source": "VN-2000"
   },
   {
     "id": 42,
@@ -756,15 +943,18 @@ const inventory = [
     "urls": [
       "https://www.ctu.edu.vn/images/upload/TT36/2019/Bieu18_E_LuanVanLuanAn_KL_DHCT_2017_2019.pdf#page=427",
       "https://vbpl.vn/FileData/TW/Lists/vbpq/Attachments/157441/VanBanGoc_35QDqppl_signed.pdf#page=48"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Vĩnh Long",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 43,
     "name": "Cồn Tròn",
     "ward": "Xã An Phú Tân",
     "river": "Hậu",
-    "lat": 9.851944,
-    "lon": 106.011111,
+    "lat": 9.850929,
+    "lon": 106.012894,
     "area": false,
     "ha": null,
     "pop": null,
@@ -773,15 +963,20 @@ const inventory = [
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.85194444,
+    "vn_lon": 106.01111111,
+    "crs_source": "VN-2000"
   },
   {
     "id": 44,
     "name": "Cồn Bần Chát",
     "ward": "Xã An Phú Tân",
     "river": "Hậu",
-    "lat": 9.832778,
-    "lon": 106.024444,
+    "lat": 9.831762,
+    "lon": 106.026227,
     "area": false,
     "ha": 473,
     "pop": null,
@@ -793,15 +988,20 @@ const inventory = [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Quyet-dinh-481-QD-UBND-2018-phe-duyet-khu-vuc-khai-thac-khoang-san-Tra-Vinh-409827.aspx",
       "https://travinh.baovinhlong.vn/thuong-mai-dich-vu/an-loc-diem-du-lich-sinh-thai-song-nuoc-13858.html",
       "https://evnspc.vn/bai-viet/ARTICLE18110082/tra-vinh-oc-dao-cuoi-cung-co-dien-luoi-quoc-gia?ArticleID=ARTICLE20070035"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.83277778,
+    "vn_lon": 106.02444444,
+    "crs_source": "VN-2000"
   },
   {
     "id": 45,
     "name": "Cồn Nghêu",
     "ward": "Xã Thới Thuận",
     "river": "Cửa sông & ven biển",
-    "lat": 10.1725,
-    "lon": 106.824722,
+    "lat": 10.17148,
+    "lon": 106.826505,
     "area": false,
     "ha": null,
     "pop": null,
@@ -811,15 +1011,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://bentretourism.vn/vi/detailnews/?id=about_45&t=he-thong-con-bai-ven-bien-ben-tre"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.1725,
+    "vn_lon": 106.82472222,
+    "crs_source": "VN-2000"
   },
   {
     "id": 46,
     "name": "Cồn Văn",
     "ward": "Xã Thới Thuận",
     "river": "Cửa sông & ven biển",
-    "lat": 10.108611,
-    "lon": 106.778889,
+    "lat": 10.107592,
+    "lon": 106.780671,
     "area": true,
     "ha": null,
     "pop": null,
@@ -829,15 +1034,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://bentretourism.vn/vi/detailnews/?id=about_45&t=he-thong-con-bai-ven-bien-ben-tre"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.10861111,
+    "vn_lon": 106.77888889,
+    "crs_source": "VN-2000"
   },
   {
     "id": 47,
     "name": "Cồn Kẽm",
     "ward": "Xã Thới Thuận",
     "river": "Cửa sông & ven biển",
-    "lat": 10.080556,
-    "lon": 106.770278,
+    "lat": 10.079536,
+    "lon": 106.77206,
     "area": true,
     "ha": null,
     "pop": null,
@@ -845,17 +1055,25 @@ const inventory = [
     "fish": "",
     "note": "Mốc Bãi Kẽm, cần kiểm tra phạm vi cồn.",
     "urls": [
-      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115",
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114",
       "https://bentretourism.vn/vi/detailnews/?id=about_45&t=he-thong-con-bai-ven-bien-ben-tre"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.08055556,
+    "vn_lon": 106.77027778,
+    "dms": "10° 04' 50'' 106° 46' 13''",
+    "page": 114,
+    "pdf_id": 4685,
+    "crs_source": "VN-2000"
   },
   {
     "id": 48,
     "name": "Cồn Chày Mười",
     "ward": "Xã Thới Thuận",
     "river": "Cửa sông & ven biển",
-    "lat": 10.065,
-    "lon": 106.761944,
+    "lat": 10.063981,
+    "lon": 106.763726,
     "area": true,
     "ha": null,
     "pop": null,
@@ -863,18 +1081,26 @@ const inventory = [
     "fish": "Vùng nghêu",
     "note": "Mốc Bãi Thới Thuận. Cũng viết Chài Mười.",
     "urls": [
-      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115",
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114",
       "https://bentretourism.vn/vi/detailnews/?id=about_45&t=he-thong-con-bai-ven-bien-ben-tre",
       "https://www.vietbao.com/p121a58001/kiem-song-tu-mo-ngheu"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.065,
+    "vn_lon": 106.76194444,
+    "dms": "10° 03' 54'' 106° 45' 43''",
+    "page": 114,
+    "pdf_id": 4688,
+    "crs_source": "VN-2000"
   },
   {
     "id": 49,
     "name": "Cồn Giăng",
     "ward": "Xã Thới Thuận",
     "river": "Cửa sông & ven biển",
-    "lat": 10.124722,
-    "lon": 106.803333,
+    "lat": 10.123703,
+    "lon": 106.805115,
     "area": true,
     "ha": null,
     "pop": null,
@@ -882,9 +1108,17 @@ const inventory = [
     "fish": "",
     "note": "Mốc Bãi Thừa Đức. Khác cồn Giăng phía Trà Vinh.",
     "urls": [
-      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115",
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114",
       "https://www2.hcmuaf.edu.vn/data/nguyenvantrai/5-Quy%20hoach%20tom%203%20huyen%20ven%20bien%20tinh%20Ben%20Tre.pdf#page=13"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.12472222,
+    "vn_lon": 106.80333333,
+    "dms": "10° 07' 29'' 106° 48' 12''",
+    "page": 114,
+    "pdf_id": 4686,
+    "crs_source": "VN-2000"
   },
   {
     "id": 50,
@@ -903,15 +1137,18 @@ const inventory = [
       "https://mapcarta.com/15528166",
       "https://didodidays.com/kinh-nghiem-du-lich-cu-lao-long-tri-con-bang-tai-tra-vinh/",
       "https://hcmuaf.edu.vn/giangvien/data/nguyenvantrai/7-Quy%20hoach%20tinh%20Tra%20Vinh.pdf#page=36"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 51,
     "name": "Cồn Bà Tư",
     "ward": "Xã Thới Thuận",
     "river": "Cửa sông & ven biển",
-    "lat": 10.0575,
-    "lon": 106.739444,
+    "lat": 10.056481,
+    "lon": 106.741226,
     "area": false,
     "ha": null,
     "pop": null,
@@ -919,17 +1156,25 @@ const inventory = [
     "fish": "",
     "note": "",
     "urls": [
-      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115",
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114",
       "https://bentretourism.vn/vi/detailnews/?id=about_45&t=he-thong-con-bai-ven-bien-ben-tre"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.0575,
+    "vn_lon": 106.73944444,
+    "dms": "10° 03' 27'' 106° 44' 22''",
+    "page": 114,
+    "pdf_id": 4689,
+    "crs_source": "VN-2000"
   },
   {
     "id": 52,
     "name": "Cồn Thới Lợi",
     "ward": "Xã Thới Thuận",
     "river": "Cửa sông & ven biển",
-    "lat": 10.041944,
-    "lon": 106.698611,
+    "lat": 10.040926,
+    "lon": 106.700393,
     "area": false,
     "ha": null,
     "pop": null,
@@ -937,34 +1182,51 @@ const inventory = [
     "fish": "",
     "note": "Xã suy ra từ lớp địa giới Template, cần xác minh.",
     "urls": [
-      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
-    ]
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.04194444,
+    "vn_lon": 106.69861111,
+    "dms": "10° 02' 31'' 106° 41' 55''",
+    "page": 114,
+    "pdf_id": 4687,
+    "crs_source": "VN-2000"
   },
   {
     "id": 53,
     "name": "Cồn Nhàn",
     "ward": "Xã Bảo Thạnh",
     "river": "Cửa sông & ven biển",
-    "lat": 10.026111,
-    "lon": 106.676111,
+    "lat": 10.025092,
+    "lon": 106.677893,
     "area": false,
     "ha": null,
     "pop": null,
     "tour": "Bãi biển phù sa",
     "fish": "",
-    "note": "",
+    "note": " Vị trí trong danh mục biển khác điểm đang dùng. Xem cả hai trước khi điều chỉnh.",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
-      "https://bentretravel.id.vn/bien-ben-tre/"
-    ]
+      "https://bentretravel.id.vn/bien-ben-tre/",
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.02611111,
+    "vn_lon": 106.67611111,
+    "pdf_id": 4692,
+    "alt_lat": 10.018426,
+    "alt_lon": 106.672615,
+    "crs_source": "VN-2000"
   },
   {
     "id": 54,
     "name": "Cồn Ngoài",
     "ward": "Xã Bảo Thạnh",
     "river": "Cửa sông & ven biển",
-    "lat": 10.024167,
-    "lon": 106.683611,
+    "lat": 10.023148,
+    "lon": 106.685393,
     "area": false,
     "ha": null,
     "pop": null,
@@ -974,7 +1236,12 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://bentretravel.id.vn/bien-ben-tre/"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 10.02416667,
+    "vn_lon": 106.68361111,
+    "crs_source": "VN-2000"
   },
   {
     "id": 55,
@@ -988,20 +1255,27 @@ const inventory = [
     "pop": null,
     "tour": "Cảnh quan cửa Hàm Luông",
     "fish": "",
-    "note": "Còn gọi là cù lao Hổ.",
+    "note": "Còn gọi là cù lao Hổ. Vị trí trong danh mục biển khác điểm đang dùng. Xem cả hai trước khi điều chỉnh.",
     "urls": [
       "https://mapcarta.com/15507380",
       "https://bentretourism.vn/vi/detailnews/?id=about_45&t=he-thong-con-bai-ven-bien-ben-tre",
-      "https://bentretravel.id.vn/bien-ben-tre/"
-    ]
+      "https://bentretravel.id.vn/bien-ben-tre/",
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "pdf_id": 4694,
+    "alt_lat": 9.983981,
+    "alt_lon": 106.635671,
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 56,
     "name": "Cồn Trâu",
     "ward": "",
     "river": "Cửa sông & ven biển",
-    "lat": 9.968611,
-    "lon": 106.688056,
+    "lat": 9.967592,
+    "lon": 106.689837,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1010,15 +1284,23 @@ const inventory = [
     "note": "",
     "urls": [
       "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.96861111,
+    "vn_lon": 106.68805556,
+    "dms": "09° 58' 07'' 106° 41' 17''",
+    "page": 115,
+    "pdf_id": 4708,
+    "crs_source": "VN-2000"
   },
   {
     "id": 57,
     "name": "Cồn Bà Thơ",
     "ward": "",
     "river": "Cửa sông & ven biển",
-    "lat": 9.966389,
-    "lon": 106.6975,
+    "lat": 9.96537,
+    "lon": 106.699282,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1027,15 +1309,23 @@ const inventory = [
     "note": "",
     "urls": [
       "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.96638889,
+    "vn_lon": 106.6975,
+    "dms": "09° 57' 59'' 106° 41' 51''",
+    "page": 115,
+    "pdf_id": 4709,
+    "crs_source": "VN-2000"
   },
   {
     "id": 58,
     "name": "Cồn Tộ",
     "ward": "",
     "river": "Cửa sông & ven biển",
-    "lat": 9.954167,
-    "lon": 106.702778,
+    "lat": 9.953148,
+    "lon": 106.704559,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1043,16 +1333,24 @@ const inventory = [
     "fish": "",
     "note": "",
     "urls": [
-      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
-    ]
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.95416667,
+    "vn_lon": 106.70277778,
+    "dms": "09° 57' 15'' 106° 42' 10''",
+    "page": 114,
+    "pdf_id": 4696,
+    "crs_source": "VN-2000"
   },
   {
     "id": 59,
     "name": "Cồn Dĩa",
     "ward": "",
     "river": "Cửa sông & ven biển",
-    "lat": 9.941389,
-    "lon": 106.743611,
+    "lat": 9.94037,
+    "lon": 106.745392,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1060,16 +1358,24 @@ const inventory = [
     "fish": "",
     "note": "",
     "urls": [
-      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
-    ]
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.94138889,
+    "vn_lon": 106.74361111,
+    "dms": "09° 56' 29'' 106° 44' 37''",
+    "page": 114,
+    "pdf_id": 4697,
+    "crs_source": "VN-2000"
   },
   {
     "id": 60,
     "name": "Cồn Bình Tự",
     "ward": "",
     "river": "Cửa sông & ven biển",
-    "lat": 9.9225,
-    "lon": 106.759444,
+    "lat": 9.921481,
+    "lon": 106.761226,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1077,16 +1383,24 @@ const inventory = [
     "fish": "",
     "note": "",
     "urls": [
-      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
-    ]
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.9225,
+    "vn_lon": 106.75944444,
+    "dms": "09° 55' 21'' 106° 45' 34''",
+    "page": 114,
+    "pdf_id": 4699,
+    "crs_source": "VN-2000"
   },
   {
     "id": 61,
     "name": "Cồn Cặp",
     "ward": "",
     "river": "Cửa sông & ven biển",
-    "lat": 9.887778,
-    "lon": 106.740833,
+    "lat": 9.886759,
+    "lon": 106.742614,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1095,15 +1409,23 @@ const inventory = [
     "note": "",
     "urls": [
       "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.88777778,
+    "vn_lon": 106.74083333,
+    "dms": "09° 53' 16'' 106° 44' 27''",
+    "page": 115,
+    "pdf_id": 4702,
+    "crs_source": "VN-2000"
   },
   {
     "id": 62,
     "name": "Cồn Lợi Trên",
     "ward": "Xã Thạnh Hải",
     "river": "Cửa sông & ven biển",
-    "lat": 9.921667,
-    "lon": 106.665,
+    "lat": 9.920648,
+    "lon": 106.666781,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1112,15 +1434,20 @@ const inventory = [
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.92166667,
+    "vn_lon": 106.665,
+    "crs_source": "VN-2000"
   },
   {
     "id": 63,
     "name": "Cồn Lợi",
     "ward": "Xã Thạnh Hải",
     "river": "Cửa sông & ven biển",
-    "lat": 9.884167,
-    "lon": 106.682778,
+    "lat": 9.883148,
+    "lon": 106.684559,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1129,15 +1456,20 @@ const inventory = [
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.88416667,
+    "vn_lon": 106.68277778,
+    "crs_source": "VN-2000"
   },
   {
     "id": 64,
     "name": "Cồn Bửng",
     "ward": "Xã Thạnh Hải",
     "river": "Cửa sông & ven biển",
-    "lat": 9.848056,
-    "lon": 106.663611,
+    "lat": 9.847037,
+    "lon": 106.665392,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1147,15 +1479,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://baovinhlong.com.vn/xa-hoi/du-lich/202612/tinh-huong-den-xac-lap-ky-luc-dia-phuong-co-nhieu-con-nhat-viet-nam-3523aca/"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.84805556,
+    "vn_lon": 106.66361111,
+    "crs_source": "VN-2000"
   },
   {
     "id": 65,
     "name": "Cồn Rừng",
     "ward": "Xã Thạnh Hải",
     "river": "Cửa sông & ven biển",
-    "lat": 9.836667,
-    "lon": 106.653889,
+    "lat": 9.835648,
+    "lon": 106.65567,
     "area": true,
     "ha": null,
     "pop": null,
@@ -1165,15 +1502,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
       "https://baovinhlong.com.vn/xa-hoi/du-lich/202612/tinh-huong-den-xac-lap-ky-luc-dia-phuong-co-nhieu-con-nhat-viet-nam-3523aca/"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.83666667,
+    "vn_lon": 106.65388889,
+    "crs_source": "VN-2000"
   },
   {
     "id": 66,
     "name": "Cồn Lớn",
     "ward": "Xã Thạnh Phong",
     "river": "Cửa sông & ven biển",
-    "lat": 9.813611,
-    "lon": 106.625278,
+    "lat": 9.812593,
+    "lon": 106.627059,
     "area": true,
     "ha": null,
     "pop": null,
@@ -1184,7 +1526,15 @@ const inventory = [
       "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115",
       "https://www2.hcmuaf.edu.vn/data/nguyenvantrai/5-Quy%20hoach%20tom%203%20huyen%20ven%20bien%20tinh%20Ben%20Tre.pdf#page=13",
       "https://giaoducthoidai.vn/huyen-thoai-o-ben-nuoc-thanh-phong-post407080.html"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.81361111,
+    "vn_lon": 106.62527778,
+    "dms": "09° 48' 49'' 106° 37' 31''",
+    "page": 115,
+    "pdf_id": 4705,
+    "crs_source": "VN-2000"
   },
   {
     "id": 67,
@@ -1202,15 +1552,18 @@ const inventory = [
     "urls": [
       "https://mapcarta.com/31409386",
       "https://dulieuphapluat.vn/van-ban/tai-nguyen-moi-truong-van-ban/ke-hoach-51kh-ubnd-nam-2021-ve-ung-pho-tham-hoa-chay-rung-tinh-ben-tre-18383.html"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 68,
     "name": "Cồn Nhàn",
     "ward": "Xã Đông Hải",
     "river": "Cửa sông & ven biển",
-    "lat": 9.553889,
-    "lon": 106.468889,
+    "lat": 9.552871,
+    "lon": 106.470669,
     "area": true,
     "ha": null,
     "pop": null,
@@ -1221,15 +1574,20 @@ const inventory = [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx",
       "https://nongnghiepmoitruong.vn/song-bap-benh-duoi-tan-rung-duong-cho-tai-dinh-cu-d776357.html",
       "https://www.vietnamplus.vn/xay-dung-khu-di-dan-khan-cap-khu-vuc-sat-lo-bo-bien-xa-dong-hai-post858002.vnp"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.55388889,
+    "vn_lon": 106.46888889,
+    "crs_source": "VN-2000"
   },
   {
     "id": 69,
     "name": "Cồn Đâm",
     "ward": "Xã Thạnh Phong",
     "river": "Cửa sông & ven biển",
-    "lat": 9.798056,
-    "lon": 106.619722,
+    "lat": 9.797037,
+    "lon": 106.621503,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1239,15 +1597,23 @@ const inventory = [
     "urls": [
       "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115",
       "https://giaoducthoidai.vn/huyen-thoai-o-ben-nuoc-thanh-phong-post407080.html"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.79805556,
+    "vn_lon": 106.61972222,
+    "dms": "09° 47' 53'' 106° 37' 11''",
+    "page": 115,
+    "pdf_id": 4712,
+    "crs_source": "VN-2000"
   },
   {
     "id": 70,
     "name": "Cồn Dược",
     "ward": "",
     "river": "Cửa sông & ven biển",
-    "lat": 9.730556,
-    "lon": 106.668333,
+    "lat": 9.729537,
+    "lon": 106.670114,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1256,15 +1622,23 @@ const inventory = [
     "note": "",
     "urls": [
       "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "vn_lat": 9.73055556,
+    "vn_lon": 106.66833333,
+    "dms": "09° 43' 50'' 106° 40' 06''",
+    "page": 115,
+    "pdf_id": 4719,
+    "crs_source": "VN-2000"
   },
   {
     "id": 71,
     "name": "Cồn Bần",
     "ward": "Xã Mỹ Long",
     "river": "Cửa sông & ven biển",
-    "lat": 9.801389,
-    "lon": 106.529167,
+    "lat": 9.800371,
+    "lon": 106.530948,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1274,15 +1648,20 @@ const inventory = [
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx",
       "https://baocantho.com.vn/kham-pha-du-lich-xanh-miet-con-tra-vinh-a172369.html"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.80138889,
+    "vn_lon": 106.52916667,
+    "crs_source": "VN-2000"
   },
   {
     "id": 72,
     "name": "Cồn Nạng",
     "ward": "Xã Mỹ Long",
     "river": "Cửa sông & ven biển",
-    "lat": 9.796389,
-    "lon": 106.533889,
+    "lat": 9.795371,
+    "lon": 106.53567,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1292,7 +1671,15 @@ const inventory = [
     "urls": [
       "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115",
       "https://www.thiennhien.net/2014/05/05/tra-vinh-rung-phong-ho-bi-xe-thit-thanh-cui/"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.79638889,
+    "vn_lon": 106.53388889,
+    "dms": "09° 47' 47'' 106° 32' 02''",
+    "page": 115,
+    "pdf_id": 4714,
+    "crs_source": "VN-2000"
   },
   {
     "id": 73,
@@ -1310,15 +1697,18 @@ const inventory = [
     "urls": [
       "https://mapcarta.com/W486146981",
       "https://dulich.tnus.edu.vn/uploads/files/Tai-lieu/VIET-NAM-VAN-HOA-VA-DU-LICH.pdf#page=921"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "crs_source": "Bản đồ tham khảo"
   },
   {
     "id": 74,
     "name": "Cồn Vượt",
     "ward": "Xã Long Hữu",
     "river": "Cửa sông & ven biển",
-    "lat": 9.713889,
-    "lon": 106.615833,
+    "lat": 9.71287,
+    "lon": 106.617614,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1329,15 +1719,23 @@ const inventory = [
       "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115",
       "https://tnmttravinh.gov.vn/files-van-ban/3776.pdf#page=1",
       "https://www.youtube.com/watch?v=bbAe5GGnyQs"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.71388889,
+    "vn_lon": 106.61583333,
+    "dms": "09° 42' 50'' 106° 36' 57''",
+    "page": 115,
+    "pdf_id": 4725,
+    "crs_source": "VN-2000"
   },
   {
     "id": 75,
     "name": "Cồn Châu",
     "ward": "",
     "river": "Cửa sông & ven biển",
-    "lat": 9.483889,
-    "lon": 106.433333,
+    "lat": 9.482871,
+    "lon": 106.435113,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1346,15 +1744,23 @@ const inventory = [
     "note": "",
     "urls": [
       "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.48388889,
+    "vn_lon": 106.43333333,
+    "dms": "09° 29' 02'' 106° 26' 00''",
+    "page": 115,
+    "pdf_id": 4730,
+    "crs_source": "VN-2000"
   },
   {
     "id": 76,
     "name": "Cồn Giăng",
     "ward": "",
     "river": "Cửa sông & ven biển",
-    "lat": 9.441944,
-    "lon": 106.438889,
+    "lat": 9.440927,
+    "lon": 106.440668,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1363,15 +1769,23 @@ const inventory = [
     "note": "",
     "urls": [
       "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.44194444,
+    "vn_lon": 106.43888889,
+    "dms": "09° 26' 31'' 106° 26' 20''",
+    "page": 115,
+    "pdf_id": 4731,
+    "crs_source": "VN-2000"
   },
   {
     "id": 77,
     "name": "Cồn Lợi",
     "ward": "",
     "river": "Cửa sông & ven biển",
-    "lat": 9.534444,
-    "lon": 106.403889,
+    "lat": 9.533427,
+    "lon": 106.405669,
     "area": false,
     "ha": null,
     "pop": null,
@@ -1380,6 +1794,1101 @@ const inventory = [
     "note": "",
     "urls": [
       "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
-    ]
+    ],
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "vn_lat": 9.53444444,
+    "vn_lon": 106.40388889,
+    "dms": "09° 32' 04'' 106° 24' 14''",
+    "page": 115,
+    "pdf_id": 4732,
+    "crs_source": "VN-2000"
+  }
+];
+const marine = [
+  {
+    "id": 4683,
+    "name": "Cửa Cống Bể",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 10.130925,
+    "lon": 106.79456,
+    "vn_lat": 10.13194444,
+    "vn_lon": 106.79277778,
+    "dms": "10° 07' 55'' 106° 47' 34''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4684,
+    "name": "Bãi Nghêu",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 10.11037,
+    "lon": 106.788449,
+    "vn_lat": 10.11138889,
+    "vn_lon": 106.78666667,
+    "dms": "10° 06' 41'' 106° 47' 12''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4685,
+    "name": "Bãi Kẽm",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 10.079536,
+    "lon": 106.77206,
+    "vn_lat": 10.08055556,
+    "vn_lon": 106.77027778,
+    "dms": "10° 04' 50'' 106° 46' 13''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": "",
+    "record": 47
+  },
+  {
+    "id": 4686,
+    "name": "Bãi Thừa Đức",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 10.123703,
+    "lon": 106.805115,
+    "vn_lat": 10.12472222,
+    "vn_lon": 106.80333333,
+    "dms": "10° 07' 29'' 106° 48' 12''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": "",
+    "record": 49
+  },
+  {
+    "id": 4687,
+    "name": "Cồn Thới Lợi",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 10.040926,
+    "lon": 106.700393,
+    "vn_lat": 10.04194444,
+    "vn_lon": 106.69861111,
+    "dms": "10° 02' 31'' 106° 41' 55''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": "",
+    "record": 52
+  },
+  {
+    "id": 4688,
+    "name": "Bãi Thới Thuận",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 10.063981,
+    "lon": 106.763726,
+    "vn_lat": 10.065,
+    "vn_lon": 106.76194444,
+    "dms": "10° 03' 54'' 106° 45' 43''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": "",
+    "record": 48
+  },
+  {
+    "id": 4689,
+    "name": "Cồn Bà Tư",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 10.056481,
+    "lon": 106.741226,
+    "vn_lat": 10.0575,
+    "vn_lon": 106.73944444,
+    "dms": "10° 03' 27'' 106° 44' 22''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": "",
+    "record": 51
+  },
+  {
+    "id": 4690,
+    "name": "Bãi Bần",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 10.011203,
+    "lon": 106.68956,
+    "vn_lat": 10.01222222,
+    "vn_lon": 106.68777778,
+    "dms": "10° 00' 44'' 106° 41' 16''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4691,
+    "name": "Cửa Bần",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 10.085647,
+    "lon": 106.775115,
+    "vn_lat": 10.08666667,
+    "vn_lon": 106.77333333,
+    "dms": "10° 05' 12'' 106° 46' 24''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4692,
+    "name": "Cồn Nhàn",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 10.018426,
+    "lon": 106.672615,
+    "vn_lat": 10.01944444,
+    "vn_lon": 106.67083333,
+    "dms": "10° 01' 10'' 106° 40' 15''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": "",
+    "record": 53
+  },
+  {
+    "id": 4693,
+    "name": "Cồn Ngang Chìm",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 10.07398,
+    "lon": 106.865671,
+    "vn_lat": 10.075,
+    "vn_lon": 106.86388889,
+    "dms": "10° 04' 30'' 106° 51' 50''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4694,
+    "name": "Cù lao Hổ",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.983981,
+    "lon": 106.635671,
+    "vn_lat": 9.985,
+    "vn_lon": 106.63388889,
+    "dms": "09° 59' 06'' 106° 38' 02''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": "",
+    "record": 55
+  },
+  {
+    "id": 4695,
+    "name": "Bãi An Thủy",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.993703,
+    "lon": 106.686782,
+    "vn_lat": 9.99472222,
+    "vn_lon": 106.685,
+    "dms": "09° 59' 41'' 106° 41' 06''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4696,
+    "name": "Cồn Tộ",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.953148,
+    "lon": 106.704559,
+    "vn_lat": 9.95416667,
+    "vn_lon": 106.70277778,
+    "dms": "09° 57' 15'' 106° 42' 10''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": "",
+    "record": 58
+  },
+  {
+    "id": 4697,
+    "name": "Cồn Dĩa",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.94037,
+    "lon": 106.745392,
+    "vn_lat": 9.94138889,
+    "vn_lon": 106.74361111,
+    "dms": "09° 56' 29'' 106° 44' 37''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": "",
+    "record": 59
+  },
+  {
+    "id": 4698,
+    "name": "Bãi An Điền",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.926759,
+    "lon": 106.667893,
+    "vn_lat": 9.92777778,
+    "vn_lon": 106.66611111,
+    "dms": "09° 55' 40'' 106° 39' 58''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4699,
+    "name": "Cồn Bình Tự",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.921481,
+    "lon": 106.761226,
+    "vn_lat": 9.9225,
+    "vn_lon": 106.75944444,
+    "dms": "09° 55' 21'' 106° 45' 34''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": "",
+    "record": 60
+  },
+  {
+    "id": 4700,
+    "name": "Cửa Cây Dừa",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.889814,
+    "lon": 106.68317,
+    "vn_lat": 9.89083333,
+    "vn_lon": 106.68138889,
+    "dms": "09° 53' 27'' 106° 40' 53''",
+    "page": 114,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=114"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4701,
+    "name": "Bãi Rễ Đước",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.874537,
+    "lon": 106.686781,
+    "vn_lat": 9.87555556,
+    "vn_lon": 106.685,
+    "dms": "09° 52' 32'' 106° 41' 06''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4702,
+    "name": "Cồn Cặp",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.886759,
+    "lon": 106.742614,
+    "vn_lat": 9.88777778,
+    "vn_lon": 106.74083333,
+    "dms": "09° 53' 16'' 106° 44' 27''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "",
+    "record": 61
+  },
+  {
+    "id": 4703,
+    "name": "Bãi Thạnh Hải",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.832592,
+    "lon": 106.662892,
+    "vn_lat": 9.83361111,
+    "vn_lon": 106.66111111,
+    "dms": "09° 50' 01'' 106° 39' 40''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4704,
+    "name": "Cửa Hồ Cờ",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.860926,
+    "lon": 106.67567,
+    "vn_lat": 9.86194444,
+    "vn_lon": 106.67388889,
+    "dms": "09° 51' 43'' 106° 40' 26''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4705,
+    "name": "Bãi Thạnh Phong",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.812593,
+    "lon": 106.627059,
+    "vn_lat": 9.81361111,
+    "vn_lon": 106.62527778,
+    "dms": "09° 48' 49'' 106° 37' 31''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "",
+    "record": 66
+  },
+  {
+    "id": 4706,
+    "name": "Cửa Vàm Hồ",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.811759,
+    "lon": 106.635392,
+    "vn_lat": 9.81277778,
+    "vn_lon": 106.63361111,
+    "dms": "09° 48' 46'' 106° 38' 01''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4707,
+    "name": "Bãi Cổ Chiên",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.779815,
+    "lon": 106.642892,
+    "vn_lat": 9.78083333,
+    "vn_lon": 106.64111111,
+    "dms": "09° 46' 51'' 106° 38' 28''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4708,
+    "name": "Cồn Trâu",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.967592,
+    "lon": 106.689837,
+    "vn_lat": 9.96861111,
+    "vn_lon": 106.68805556,
+    "dms": "09° 58' 07'' 106° 41' 17''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "",
+    "record": 56
+  },
+  {
+    "id": 4709,
+    "name": "Cồn Bà Thơ",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.96537,
+    "lon": 106.699282,
+    "vn_lat": 9.96638889,
+    "vn_lon": 106.6975,
+    "dms": "09° 57' 59'' 106° 41' 51''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "",
+    "record": 57
+  },
+  {
+    "id": 4710,
+    "name": "Cửa Mương Tàu",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.897315,
+    "lon": 106.678726,
+    "vn_lat": 9.89833333,
+    "vn_lon": 106.67694444,
+    "dms": "09° 53' 54'' 106° 40' 37''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4711,
+    "name": "Cửa Cây Bàng",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.877592,
+    "lon": 106.685948,
+    "vn_lat": 9.87861111,
+    "vn_lon": 106.68416667,
+    "dms": "09° 52' 43'' 106° 41' 03''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4712,
+    "name": "Cồn Đâm",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.797037,
+    "lon": 106.621503,
+    "vn_lat": 9.79805556,
+    "vn_lon": 106.61972222,
+    "dms": "09° 47' 53'' 106° 37' 11''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "",
+    "record": 69
+  },
+  {
+    "id": 4713,
+    "name": "Bãi Cây Mắm",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.830649,
+    "lon": 106.544003,
+    "vn_lat": 9.83166667,
+    "vn_lon": 106.54222222,
+    "dms": "09° 49' 54'' 106° 32' 32''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4714,
+    "name": "Cồn Nạng",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.795371,
+    "lon": 106.53567,
+    "vn_lat": 9.79638889,
+    "vn_lon": 106.53388889,
+    "dms": "09° 47' 47'' 106° 32' 02''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "",
+    "record": 72
+  },
+  {
+    "id": 4715,
+    "name": "Cửa Cung Hầu",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.81426,
+    "lon": 106.532892,
+    "vn_lat": 9.81527778,
+    "vn_lon": 106.53111111,
+    "dms": "09° 48' 55'' 106° 31' 52''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4716,
+    "name": "Bãi Bến Đáy",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.772871,
+    "lon": 106.524281,
+    "vn_lat": 9.77388889,
+    "vn_lon": 106.5225,
+    "dms": "09° 46' 26'' 106° 31' 21''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4717,
+    "name": "Bãi Mỹ Long",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.780926,
+    "lon": 106.551781,
+    "vn_lat": 9.78194444,
+    "vn_lon": 106.55,
+    "dms": "09° 46' 55'' 106° 33' 00''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4718,
+    "name": "Cửa Bến Chùa",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.752037,
+    "lon": 106.543447,
+    "vn_lat": 9.75305556,
+    "vn_lon": 106.54166667,
+    "dms": "09° 45' 11'' 106° 32' 30''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4719,
+    "name": "Cồn Dược",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.729537,
+    "lon": 106.670114,
+    "vn_lat": 9.73055556,
+    "vn_lon": 106.66833333,
+    "dms": "09° 43' 50'' 106° 40' 06''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "",
+    "record": 70
+  },
+  {
+    "id": 4720,
+    "name": "Bãi Hiệp Thạnh",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.711759,
+    "lon": 106.576781,
+    "vn_lat": 9.71277778,
+    "vn_lon": 106.575,
+    "dms": "09° 42' 46'' 106° 34' 30''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4721,
+    "name": "Cửa Láng Nước",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.695926,
+    "lon": 106.571225,
+    "vn_lat": 9.69694444,
+    "vn_lon": 106.56944444,
+    "dms": "09° 41' 49'' 106° 34' 10''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4722,
+    "name": "Bãi Nhà Mát",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.670093,
+    "lon": 106.580669,
+    "vn_lat": 9.67111111,
+    "vn_lon": 106.57888889,
+    "dms": "09° 40' 16'' 106° 34' 44''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4723,
+    "name": "Bãi Ba Động",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.602871,
+    "lon": 106.552058,
+    "vn_lat": 9.60388889,
+    "vn_lon": 106.55027778,
+    "dms": "09° 36' 14'' 106° 33' 01''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4724,
+    "name": "Cửa Khâu Lầu",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.588982,
+    "lon": 106.537336,
+    "vn_lat": 9.59,
+    "vn_lon": 106.53555556,
+    "dms": "09° 35' 24'' 106° 32' 08''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4725,
+    "name": "Cồn Vượt",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.71287,
+    "lon": 106.617614,
+    "vn_lat": 9.71388889,
+    "vn_lon": 106.61583333,
+    "dms": "09° 42' 50'' 106° 36' 57''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "",
+    "record": 74
+  },
+  {
+    "id": 4726,
+    "name": "Cửa Rồng",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.533427,
+    "lon": 106.410391,
+    "vn_lat": 9.53444444,
+    "vn_lon": 106.40861111,
+    "dms": "09° 32' 04'' 106° 24' 31''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4727,
+    "name": "Cửa Cồn Lợi",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.534538,
+    "lon": 106.409002,
+    "vn_lat": 9.53555556,
+    "vn_lon": 106.40722222,
+    "dms": "09° 32' 08'' 106° 24' 26''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4728,
+    "name": "Bãi Động Cao",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.537871,
+    "lon": 106.422336,
+    "vn_lat": 9.53888889,
+    "vn_lon": 106.42055556,
+    "dms": "09° 32' 20'' 106° 25' 14''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4729,
+    "name": "Bãi Cồn Lợi",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.502038,
+    "lon": 106.404002,
+    "vn_lat": 9.50305556,
+    "vn_lon": 106.40222222,
+    "dms": "09° 30' 11'' 106° 24' 08''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4730,
+    "name": "Cồn Châu",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.482871,
+    "lon": 106.435113,
+    "vn_lat": 9.48388889,
+    "vn_lon": 106.43333333,
+    "dms": "09° 29' 02'' 106° 26' 00''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "",
+    "record": 75
+  },
+  {
+    "id": 4731,
+    "name": "Cồn Giăng",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.440927,
+    "lon": 106.440668,
+    "vn_lat": 9.44194444,
+    "vn_lon": 106.43888889,
+    "dms": "09° 26' 31'' 106° 26' 20''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "",
+    "record": 76
+  },
+  {
+    "id": 4732,
+    "name": "Cồn Lợi",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.533427,
+    "lon": 106.405669,
+    "vn_lat": 9.53444444,
+    "vn_lon": 106.40388889,
+    "dms": "09° 32' 04'' 106° 24' 14''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "",
+    "record": 77
+  },
+  {
+    "id": 4733,
+    "name": "Cửa Động Cao",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.535093,
+    "lon": 106.442058,
+    "vn_lat": 9.53611111,
+    "vn_lon": 106.44027778,
+    "dms": "09° 32' 10'' 106° 26' 25''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4734,
+    "name": "Rạn Chòm Đá",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.472593,
+    "lon": 106.429002,
+    "vn_lat": 9.47361111,
+    "vn_lon": 106.42722222,
+    "dms": "09° 28' 25'' 106° 25' 38''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": ""
+  },
+  {
+    "id": 4735,
+    "name": "Cửa Định An",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh – Sóc Trăng",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.526761,
+    "lon": 106.355947,
+    "vn_lat": 9.52777778,
+    "vn_lon": 106.35416667,
+    "dms": "09° 31' 40'' 106° 21' 15''",
+    "page": 115,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=115"
+    ],
+    "note": "Địa danh chung với Sóc Trăng cũ, nay thuộc Cần Thơ."
+  },
+  {
+    "id": 153,
+    "name": "Đèn biển Hàm Luông",
+    "province": "Vĩnh Long",
+    "former": "Bến Tre",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.97287,
+    "lon": 106.638171,
+    "vn_lat": 9.97388889,
+    "vn_lon": 106.63638889,
+    "dms": "09° 58' 26'' 106° 38' 11''",
+    "page": 133,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=133"
+    ],
+    "note": ""
+  },
+  {
+    "id": 154,
+    "name": "Đèn biển Ba Động",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.686204,
+    "lon": 106.575947,
+    "vn_lat": 9.68722222,
+    "vn_lon": 106.57416667,
+    "dms": "09° 41' 14'' 106° 34' 27''",
+    "page": 133,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=133"
+    ],
+    "note": ""
+  },
+  {
+    "id": 155,
+    "name": "Đèn biển Hồ Tàu",
+    "province": "Vĩnh Long",
+    "former": "Trà Vinh",
+    "ward": "",
+    "river": "Ven biển",
+    "area": false,
+    "lat": 9.531205,
+    "lon": 106.37678,
+    "vn_lat": 9.53222222,
+    "vn_lon": 106.375,
+    "dms": "09° 31' 56'' 106° 22' 30''",
+    "page": 133,
+    "urls": [
+      "https://mae.gov.vn/noidung/Lists/VBQPPL/Attachments/514/1_DanhMuc_TT_DiaDanh_BanHanh.pdf#page=133"
+    ],
+    "note": ""
   }
 ];
