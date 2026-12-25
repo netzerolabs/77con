@@ -586,12 +586,13 @@ const inventory = [
     "area": false,
     "ha": null,
     "pop": null,
-    "tour": "Du lịch cù lao Long Trị",
-    "fish": "",
+    "tour": "",
+    "fish": "Nuôi cá tra theo tư liệu quy hoạch",
     "note": "",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx",
-      "https://baocantho.com.vn/kham-pha-du-lich-xanh-miet-con-tra-vinh-a172369.html"
+      "https://baocantho.com.vn/kham-pha-du-lich-xanh-miet-con-tra-vinh-a172369.html",
+      "https://hcmuaf.edu.vn/giangvien/data/nguyenvantrai/7-Quy%20hoach%20tinh%20Tra%20Vinh.pdf#page=36"
     ]
   },
   {
@@ -656,14 +657,15 @@ const inventory = [
     "lat": 9.878333,
     "lon": 106.473889,
     "area": false,
-    "ha": null,
-    "pop": null,
+    "ha": 300,
+    "pop": 415,
     "tour": "",
     "fish": "",
-    "note": "Phân biệt với cồn Phụng trên sông Tiền.",
+    "note": "Phân biệt với cồn Phụng trên sông Tiền. Số liệu EVN năm 2017 theo phạm vi ấp Cồn Phụng.",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx",
-      "https://baocantho.com.vn/kham-pha-du-lich-xanh-miet-con-tra-vinh-a172369.html"
+      "https://baocantho.com.vn/kham-pha-du-lich-xanh-miet-con-tra-vinh-a172369.html",
+      "https://evnspc.vn/bai-viet/ARTICLE17120014/trien-khai-cong-trinh-cap-dien-cho-cac-ho-dan-thuoc-con-phung-va-con-an-loc-tinh-tra-vinh?ArticleID=F02WEB-202411-0000000000005"
     ]
   },
   {
@@ -726,14 +728,16 @@ const inventory = [
     "lat": 9.899167,
     "lon": 105.979722,
     "area": false,
-    "ha": null,
+    "ha": 929,
     "pop": null,
     "tour": "Vườn cây ăn trái",
     "fish": "",
-    "note": "Tên khác Tân Qui, đầu cồn là ấp Tích Khánh.",
+    "note": "Tên khác Tân Qui, đầu cồn là ấp Tích Khánh. Phạm vi tính diện tích khác nhau giữa các nguồn.",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx",
-      "https://www.nguoiduatin.vn/tran-tro-cu-lao-song-hau-ky-1-20481344.htm"
+      "https://www.nguoiduatin.vn/tran-tro-cu-lao-song-hau-ky-1-20481344.htm",
+      "https://www.vacne.org.vn/tran-tro-cu-lao-song-hau-%E2%80%93-ky-1/210754.html",
+      "https://vtv.vn/vtv9/tra-vinh-niem-vui-co-duong-giao-thong-cua-nguoi-dan-xu-cu-lao-20200827090137933.htm"
     ]
   },
   {
@@ -779,14 +783,16 @@ const inventory = [
     "lat": 9.832778,
     "lon": 106.024444,
     "area": false,
-    "ha": null,
+    "ha": 473,
     "pop": null,
-    "tour": "",
-    "fish": "",
-    "note": "Kiểm tra tên Đồng Tháp ở cùng khu vực.",
+    "tour": "Vườn cây ăn trái",
+    "fish": "Nuôi và khai thác thủy sản",
+    "note": "Còn gọi là cồn An Lộc. EVN ghi trên 473 ha tự nhiên, gồm cả khu vực ngoài đất sản xuất.",
     "urls": [
       "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx",
-      "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Quyet-dinh-481-QD-UBND-2018-phe-duyet-khu-vuc-khai-thac-khoang-san-Tra-Vinh-409827.aspx"
+      "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Quyet-dinh-481-QD-UBND-2018-phe-duyet-khu-vuc-khai-thac-khoang-san-Tra-Vinh-409827.aspx",
+      "https://travinh.baovinhlong.vn/thuong-mai-dich-vu/an-loc-diem-du-lich-sinh-thai-song-nuoc-13858.html",
+      "https://evnspc.vn/bai-viet/ARTICLE18110082/tra-vinh-oc-dao-cuoi-cung-co-dien-luoi-quoc-gia?ArticleID=ARTICLE20070035"
     ]
   },
   {
@@ -882,21 +888,21 @@ const inventory = [
   },
   {
     "id": 50,
-    "name": "Cồn Trẹt",
-    "ward": "Xã Thới Thuận",
-    "river": "Cửa sông & ven biển",
-    "lat": 10.0793,
-    "lon": 106.7475,
-    "area": true,
-    "ha": null,
+    "name": "Cồn Bàng",
+    "ward": "Phường Long Đức",
+    "river": "Cổ Chiên",
+    "lat": 9.97154,
+    "lon": 106.36822,
+    "area": false,
+    "ha": 336,
     "pop": null,
-    "tour": "",
-    "fish": "",
-    "note": "Mốc xã Thới Thuận cũ, cần khảo sát cồn cát.",
+    "tour": "Vườn cây, du lịch cù lao Long Trị",
+    "fish": "Nuôi cá tra theo tư liệu quy hoạch",
+    "note": "Bản đồ ghi Cù Lao Bàn. Cần đối chiếu tên và vị trí.",
     "urls": [
-      "https://mapcarta.com/vi/39192134",
-      "https://www.sggp.org.vn/tinh-ngheu-hai-manh-om-rung-bien-post175972.html",
-      "https://www.thuvientailieu.vn/tai-lieu/dia-danh-phan-anh-dia-hinh-thuy-van-o-tay-nam-bo-vo-nu-hanh-trang-52228/"
+      "https://mapcarta.com/15528166",
+      "https://didodidays.com/kinh-nghiem-du-lich-cu-lao-long-tri-con-bang-tai-tra-vinh/",
+      "https://hcmuaf.edu.vn/giangvien/data/nguyenvantrai/7-Quy%20hoach%20tinh%20Tra%20Vinh.pdf#page=36"
     ]
   },
   {
@@ -1200,20 +1206,21 @@ const inventory = [
   },
   {
     "id": 68,
-    "name": "Cồn Cao",
-    "ward": "Xã Thạnh Phong",
+    "name": "Cồn Nhàn",
+    "ward": "Xã Đông Hải",
     "river": "Cửa sông & ven biển",
-    "lat": 9.811944,
-    "lon": 106.6225,
+    "lat": 9.553889,
+    "lon": 106.468889,
     "area": true,
     "ha": null,
     "pop": null,
-    "tour": "Lịch sử đường Hồ Chí Minh trên biển",
+    "tour": "",
     "fish": "",
-    "note": "Mốc di tích. Nguồn cho biết bãi đã liền bờ.",
+    "note": "Mốc ấp Hồ Thùng trong khu vực sạt lở. Phân biệt với cồn Nhàn ở Bảo Thạnh.",
     "urls": [
-      "https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Thong-tu-12-2017-TT-BTNMT-dia-danh-dan-cu-son-van-thuy-van-kinh-te-xa-hoi-lap-ban-do-Ben-Tre-344537.aspx",
-      "https://giaoducthoidai.vn/huyen-thoai-o-ben-nuoc-thanh-phong-post407080.html"
+      "https://thuvienphapluat.vn/van-ban/Tai-nguyen-Moi-truong/Thong-tu-21-2017-TT-BTNMT-Danh-muc-dia-dan-dan-cu-phuc-vu-lap-ban-do-Tra-Vinh-361805.aspx",
+      "https://nongnghiepmoitruong.vn/song-bap-benh-duoi-tan-rung-duong-cho-tai-dinh-cu-d776357.html",
+      "https://www.vietnamplus.vn/xay-dung-khu-di-dan-khan-cap-khu-vuc-sat-lo-bo-bien-xa-dong-hai-post858002.vnp"
     ]
   },
   {
