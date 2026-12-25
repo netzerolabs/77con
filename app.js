@@ -28,9 +28,10 @@ function init(){
 }
 function filter(){
  let q=norm($('q').value.trim()),s=$('status').value;
- rows=all.filter(r=>r.former.includes($('former').value)&&(!$('river').value||r.river===$('river').value)&&(!$('ward').value||r.ward.split(' / ').includes($('ward').value))&&norm([idstr(r),r.name,r.ward,r.province,r.former,r.note,r.river,r.fish,r.tour].join(' ')).includes(q)&&(!s||({con:r.name.startsWith('Cồn '),linked:r.record,point:!r.area,area:r.area,missing:!r.ward,tour:r.tour,fish:r.fish,edit:edits[r.id]})[s]));
+ rows=all.filter(r=>r.former.includes($('former').value)&&(!$('river').value||r.river===$('river').value)&&(!$('ward').value||r.ward.split(' / ').includes($('ward').value))&&(/^#?\d+$/.test(q)?r.id===Number(q.replace('#','')):norm([idstr(r),r.name,r.ward,r.province,r.former,r.note,r.river,r.fish,r.tour].join(' ')).includes(q))&&(!s||({con:r.name.startsWith('Cồn '),linked:r.record,point:!r.area,area:r.area,missing:!r.ward,tour:r.tour,fish:r.fish,edit:edits[r.id]})[s]));
  $('count').textContent=rows.length+' / '+all.length+' hồ sơ';
  let n=rows.filter(r=>r.area).length;
+ document.querySelector('.box').textContent=sea()?'◆':'■';
  $('totals').textContent=(rows.length-n)+' điểm địa danh · '+n+' mốc';
  $('list').innerHTML=rows.map(r=>'<button class="row" data-id="'+r.id+'"><span class="num '+(r.area?'approx':'')+'">'+idstr(r)+'</span><span>'+esc(r.name)+(edits[r.id]?' ✎':'')+'<small>'+esc(sea()?'Tỉnh cũ · '+r.former:r.ward||'Chưa rõ xã · '+r.river)+'</small></span><span class="push">'+(r.ha!=null?'≈ '+fmt(r.ha)+' ha':'›')+'</span></button>').join('')||'<p style="padding:18px">Không tìm thấy hồ sơ. Hãy thử xóa bộ lọc.</p>';
  closeCard();fit()
@@ -59,6 +60,7 @@ function basemap(u){
  if(!img){img=new Image();tiles.set(url,img);img.onload=()=>requestAnimationFrame(draw);img.onerror=()=>{if($('osm').checked){$('osm').checked=false;tell('Không tải được OSM. Đang dùng bản đồ địa giới.');draw()}};img.src=url;if(tiles.size>220)tiles.delete(tiles.keys().next().value)}
  if(img.naturalWidth)ctx.drawImage(img,ox+size*i,oy+size*j,size+.6,size+.6)
  }}
+$('layers').ontoggle=()=>draw();
 function draw(){
  if(!W||!rows)return;
  const u=scale(),px=x=>W/2+(x-X)*u,py=y=>H/2+(Y-merc(y))*u;
@@ -72,18 +74,61 @@ function draw(){
  }
  ctx.textAlign='center';ctx.textBaseline='middle';
  if(!osm){ctx.fillStyle='#618780';ctx.font='600 12px system-ui';
- for(let [s,x,y] of [['VĨNH LONG',105.976,10.22],['BẾN TRE',106.375,10.235],['TRÀ VINH',106.325,9.93],['B I Ể N   Đ Ô N G',106.78,9.65],['Ba Tri',106.59,10.04],['Duyên Hải',106.49,9.64]])if(z<10.5)ctx.fillText(s,px(x),py(y))}
+ for(let [s,x,y] of [['VĨNH LONG',105.976,10.22],['BẾN TRE',106.375,10.235],['TRÀ VINH',106.325,9.93],['B I Ể N   Đ Ô N G',106.78,9.65],['Ba Tri',106.59,10.04],['Duyên Hải',106.49,9.64]])if(z<10.5&&sea())ctx.fillText(s,px(x),py(y))}
  for(let [k,x,y] of sites)if($(k===344?'culture':'aqua').checked){ctx.fillStyle=k===344?'#a43882':'#3264ce';ctx.beginPath();ctx.arc(px(x),py(y),3,0,7);ctx.fill()}
  hits=[];
+ // Keep the geographic anchor fixed. Offset only the numbered label.
+ if(!sea()){
+   const small=W<540, radius=small?10:12, gap=radius*2+3;
+   const blocks=['.legend','.tools','#layers','#credit'].map(sel=>{
+     const b=document.querySelector(sel).getBoundingClientRect(), m=c.getBoundingClientRect();
+     return [b.left-m.left-radius,b.top-m.top-radius,b.right-m.left+radius,b.bottom-m.top+radius]
+   });
+   const anchors=rows.map(r=>({r,x:px(r.lon),y:py(r.lat)})).filter(p=>p.x>=0&&p.y>=0&&p.x<=W&&p.y<=H);
+   for(const p of anchors){
+     let pick=null,score=Infinity;
+     for(let ring=0;ring<26;ring++){
+       const dist=gap*ring*.55, count=ring?ring*8:1;
+       if(dist>score)break;
+       for(let i=0;i<count;i++){
+         let angle=2*Math.PI*i/count,x=p.x+Math.cos(angle)*dist,y=p.y+Math.sin(angle)*dist;
+         if(x<radius+2||y<radius+2||x>W-radius-2||y>H-radius-2)continue;
+         if(blocks.some(([a,b,d,e])=>x>a&&x<d&&y>b&&y<e))continue;
+         if(hits.some(t=>(x-t.x)**2+(y-t.y)**2<gap*gap-.01))continue;
+         let cost=dist;
+         if(ring&&anchors.some(q=>q!==p&&(q.x-x)**2+(q.y-y)**2<radius**2))cost+=gap;
+         if(cost<score){pick={x,y};score=cost}
+       }
+     }
+     hits.push({...pick||{x:p.x,y:p.y},a:[p.r],anchor:p});
+   }
+   for(const {x,y,anchor:p} of hits){
+     if(Math.hypot(x-p.x,y-p.y)<1)continue;
+     ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(x,y);
+     ctx.lineWidth=2.6;ctx.strokeStyle='white';ctx.stroke();
+     ctx.lineWidth=1.2;ctx.strokeStyle=p.r.area?'#a85508':'#00574c';ctx.stroke();
+     ctx.fillStyle=ctx.strokeStyle;ctx.beginPath();ctx.arc(p.x,p.y,2.6,0,7);ctx.fill();
+   }
+ }
+ if(sea())
  for(let r of rows){let x=px(r.lon),y=py(r.lat);if(x< -20||x>W+20||y< -20||y>H+20)continue;
  let h=hits.find(t=>Math.hypot(x-t.x,y-t.y)<(z<15?29:16)&&r!==selected&&!t.a.includes(selected));
  if(h){h.a.push(r)}else hits.push({x,y,a:[r]})}
  let taken=hits.map(({x,y})=>[x-15,y-15,x+15,y+15]);
  for(let {x,y,a} of hits){let r=a[0],group=a.length>1;
  ctx.beginPath();ctx.fillStyle=group?'#183d46':r.area?'#b6610e':'#007b64';
- if(!group&&r.area){ctx.moveTo(x,y-10);ctx.lineTo(x+10,y);ctx.lineTo(x,y+10);ctx.lineTo(x-10,y);ctx.closePath()}else ctx.arc(x,y,group?14:r===selected?11:8,0,7);
+ if(!sea()){
+   let radius=W<540?10:12;
+   if(r.area)ctx.roundRect(x-radius,y-radius,2*radius,2*radius,4);
+   else ctx.arc(x,y,radius,0,7);
+ }else if(!group&&r.area){ctx.moveTo(x,y-10);ctx.lineTo(x+10,y);ctx.lineTo(x,y+10);ctx.lineTo(x-10,y);ctx.closePath()}else ctx.arc(x,y,group?14:r===selected?11:8,0,7);
  ctx.strokeStyle=r===selected?'#ffca59':'white';ctx.lineWidth=r===selected?4:2;ctx.fill();ctx.stroke();
  if(group){ctx.fillStyle='white';ctx.font='bold 12px system-ui';ctx.fillText(a.length,x,y);continue}
+ if(!sea()){
+   ctx.font=W<540?'bold 10px system-ui':'bold 12px system-ui';
+   ctx.fillStyle='#fff';ctx.fillText(idstr(r),x,y+.5);
+   if(z<10.7&&rows.length>12)continue;
+ }
  if(!$('labels').checked)continue;
  ctx.font='600 12px system-ui';let w=ctx.measureText(r.name).width+7;
  for(let sign of [1,-1]){let tx=x+sign*(17+w/2),b=[tx-w/2,y-9,tx+w/2,y+9];if(b[0]<0||b[2]>W||taken.some(t=>t[0]<b[2]&&t[2]>b[0]&&t[1]<b[3]&&t[3]>b[1]))continue;
@@ -95,7 +140,8 @@ c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);start=[e.offsetX,e.offsetY,
 c.onpointermove=e=>{if(!start)return;X=start[2]-(e.offsetX-start[0])/scale();Y=start[3]+(e.offsetY-start[1])/scale();draw()};
 c.onpointercancel=()=>start=null;
 c.onpointerup=e=>{if(!start)return;let moved=Math.hypot(e.offsetX-start[0],e.offsetY-start[1]);start=null;if(moved>5)return;
- let hit=hits.find(t=>Math.hypot(t.x-e.offsetX,t.y-e.offsetY)<16);
+ let hit,best=16;
+ for(const t of hits){const d=Math.hypot(t.x-e.offsetX,t.y-e.offsetY);if(d<best){hit=t;best=d}}
  if(!hit){closeCard();draw()}else if(hit.a.length===1)openCard(hit.a[0]);else{X+=(hit.x-W/2)/scale();Y-=(hit.y-H/2)/scale();zoom(1.6)}};
 c.onwheel=e=>{e.preventDefault();zoom(-Math.sign(e.deltaY)*.55,e.offsetX,e.offsetY)};
 function closeCard(){selected=null;$('detail').hidden=true;document.querySelector('.active')?.classList.remove('active')}
@@ -131,7 +177,7 @@ function edit(r){
  if(data.lat!==r.lat||data.lon!==r.lon)edits[r.id].crs_source='Bản sửa WGS84';let saved=true;try{localStorage.setItem(key,JSON.stringify(edits))}catch{saved=false}
  modal.close();$('river').innerHTML='<option value="">Tất cả sông</option>';options('river',all.map(x=>(edits[x.id]||x).river));$('q').value=$('status').value='';init();reset();openCard(edits[r.id]);tell(saved?'Đã lưu trên trình duyệt':'Chỉ lưu trong phiên này. Hãy xuất ngay.')
  }}
-$('info').onclick=()=>dialog('Phạm vi rà soát','<p><a href="'+inventory[0].urls[1]+'" target="_blank" rel="noopener">Báo Vĩnh Long</a> ghi nhận 77 cồn tự nhiên ở 33 xã, phường. Chưa có phụ lục để đối chiếu từng tên. Các mã trên bản đồ do dự án đặt. Một số tên có thể trùng, đã liền bờ hoặc nằm ngoài danh mục.</p><p>Điểm tròn lấy từ danh mục địa danh hoặc bản đồ tham khảo. Hình thoi chỉ vị trí lân cận. Số trong vòng tròn đậm là số hồ sơ trong cụm. Bấm để phóng to.</p><p>Đối chiếu tên xã theo địa giới 2025 của Template. Bản đồ đã giản lược. Ba tỉnh cũ Bến Tre, Trà Vinh và Vĩnh Long nay cùng thuộc tỉnh Vĩnh Long. Tọa độ VN-2000 được chuyển sang WGS84 theo EPSG:6960. Ngoài khơi chỉ dùng tham khảo. Lớp địa danh biển có 56 mục riêng từ Thông tư 33/2024, gồm cả Cửa Định An chung với Sóc Trăng cũ. Không dùng để dẫn đường hay xác định ranh đất.</p><p>Điểm thủy sản gồm nuôi lồng bè, nuôi cá tra và hợp tác xã. Lớp di tích và thủy sản chỉ bao phủ một phần tỉnh. Trường trống nghĩa là chưa rõ.</p><p>Long Ngo phát triển · <a href="https://github.com/netzerolabs/77con" target="_blank" rel="noopener">Mã nguồn và phương pháp</a> · <a href="https://netzerolabs.github.io/Template/gallery.html" target="_blank" rel="noopener">Bộ mẫu WebGIS</a></p>');
+$('info').onclick=()=>dialog('Phạm vi rà soát','<p><a href="'+inventory[0].urls[1]+'" target="_blank" rel="noopener">Báo Vĩnh Long</a> ghi nhận 77 cồn tự nhiên ở 33 xã, phường. Chưa có phụ lục để đối chiếu từng tên. Các mã trên bản đồ do dự án đặt. Một số tên có thể trùng, đã liền bờ hoặc nằm ngoài danh mục.</p><p>Điểm tròn lấy từ danh mục địa danh hoặc bản đồ tham khảo. Ký hiệu màu cam chỉ mốc lân cận. Trong lớp 77 cồn, số trên bản đồ trùng mã hồ sơ kể cả khi lọc. Đường nối chỉ vị trí gốc khi nhãn được dời để tránh chồng lấn. Trong lớp biển, vòng tròn đậm đếm số điểm trong cụm.</p><p>Đối chiếu tên xã theo địa giới 2025 của Template. Bản đồ đã giản lược. Ba tỉnh cũ Bến Tre, Trà Vinh và Vĩnh Long nay cùng thuộc tỉnh Vĩnh Long. Tọa độ VN-2000 được chuyển sang WGS84 theo EPSG:6960. Ngoài khơi chỉ dùng tham khảo. Lớp địa danh biển có 56 mục riêng từ Thông tư 33/2024, gồm cả Cửa Định An chung với Sóc Trăng cũ. Không dùng để dẫn đường hay xác định ranh đất.</p><p>Điểm thủy sản gồm nuôi lồng bè, nuôi cá tra và hợp tác xã. Lớp di tích và thủy sản chỉ bao phủ một phần tỉnh. Trường trống nghĩa là chưa rõ.</p><p>Long Ngo phát triển · <a href="https://github.com/netzerolabs/77con" target="_blank" rel="noopener">Mã nguồn và phương pháp</a> · <a href="https://netzerolabs.github.io/Template/gallery.html" target="_blank" rel="noopener">Bộ mẫu WebGIS</a></p>');
 function download(name,content,type){
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
 }

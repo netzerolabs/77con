@@ -21,7 +21,7 @@ Chọn **Địa danh biển** để xem 56 mục từ phụ lục Thông tư 33/
 
 ## Sử dụng và cập nhật
 
-1. Tìm tên không dấu hoặc chọn xã và tuyến sông. Bấm cụm số để phóng to. Chọn điểm hoặc dòng để xem số liệu, giá trị du lịch, thủy sản và nguồn.
+1. Tìm tên không dấu hoặc chọn xã và tuyến sông. Các mã 01–77 trên bản đồ giữ nguyên theo danh sách khi lọc. Nhập số hoặc #07 để chọn theo mã. Đường nối chỉ về tọa độ gốc khi nhãn phải dời. Hình vuông cam là mốc khu vực. Lớp biển vẫn gom cụm. Chọn điểm hoặc dòng để xem số liệu, giá trị du lịch, thủy sản và nguồn.
 2. Dùng **Bổ sung hồ sơ** để sửa từng dòng trên trình duyệt. Thay tên ứng viên chưa đúng bằng cồn còn thiếu. Khi xác nhận tọa độ, bỏ chọn **Chỉ là mốc khu vực** và lưu nguồn, ngày khảo sát trong ghi chú.
 3. **Xuất dữ liệu** tạo CSV UTF-8 hoặc GeoJSON theo bộ lọc. Với mốc tạm, geometry bằng null, tọa độ gợi ý nằm trong ref_lat và ref_lon. Điểm địa danh theo thứ tự kinh độ, vĩ độ. Mở GeoJSON trong QGIS để kiểm tra.
 4. Tải **data.js** để lấy đủ 77 dòng, kiểm tra thay đổi và thay [data.js](data.js) trong kho. Chỉnh sửa cục bộ không tự đồng bộ. Bản sửa trên thiết bị ưu tiên hơn bản tải từ GitHub. Sao lưu trước khi xóa dữ liệu trang.
