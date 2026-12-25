@@ -1,0 +1,120 @@
+'use strict';
+const $=id=>document.getElementById(id), c=$('map'),ctx=c.getContext('2d'),key='vl77.v1',modal=$('modal');
+const esc=v=>String(v??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const norm=v=>v.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('đ','d');
+const fmt=v=>v==null?'Chưa có':v.toLocaleString('vi-VN'),idstr=r=>String(r.id).padStart(2,'0');
+let edits={};try{edits=JSON.parse(localStorage.getItem(key)||'{}')}catch{}
+let all,rows,selected,W,H,z,X,Y,hits=[],tiles=new Map(),timer;
+function tell(s){$('message').textContent=s;$('message').hidden=false;clearTimeout(timer);timer=setTimeout(()=>$('message').hidden=true,3600)}
+function options(id,arr){for(const x of new Set(arr))$(id).add(new Option(x,x))}
+
+function init(){
+ all=inventory.map(r=>edits[r.id]||r);
+ $('ward').innerHTML='<option value="">Tất cả xã, phường</option>';
+ options('ward',all.flatMap(r=>r.ward.split(' / ')).filter(Boolean).sort((a,b)=>a.localeCompare(b,'vi')));
+ filter()
+}
+function filter(){
+ let q=norm($('q').value.trim()),s=$('status').value;
+ rows=all.filter(r=>(!$('river').value||r.river===$('river').value)&&(!$('ward').value||r.ward.split(' / ').includes($('ward').value))&&norm([idstr(r),r.name,r.ward,r.note,r.river,r.fish,r.tour].join(' ')).includes(q)&&(!s||({point:!r.area,area:r.area,missing:!r.ward,tour:r.tour,fish:r.fish,edit:edits[r.id]})[s]));
+ $('count').textContent=rows.length+' / 77 hồ sơ';
+ let n=rows.filter(r=>r.area).length;
+ $('totals').textContent=(rows.length-n)+' điểm địa danh · '+n+' mốc';
+ $('list').innerHTML=rows.map(r=>'<button class="row" data-id="'+r.id+'"><span class="num '+(r.area?'approx':'')+'">'+idstr(r)+'</span><span>'+esc(r.name)+(edits[r.id]?' ✎':'')+'<small>'+esc(r.ward||'Chưa rõ xã · '+r.river)+'</small></span><span class="push">'+(r.ha!=null?'≈ '+fmt(r.ha)+' ha':'›')+'</span></button>').join('')||'<p style="padding:18px">Không tìm thấy hồ sơ. Hãy thử xóa bộ lọc.</p>';
+ closeCard();fit()
+}
+function reset(){for(let id of ['q','ward','river','status'])$(id).value='';filter()}
+$('reset').onclick=reset;
+for(let id of ['q','ward','river','status'])$(id).oninput=filter;
+$('list').onclick=e=>{let el=e.target.closest('[data-id]');if(el)openCard(all[+el.dataset.id-1])};
+const merc=lat=>Math.asinh(Math.tan(lat*Math.PI/180))*180/Math.PI;
+function fit(){
+ let a=rows.length?rows:all,x=a.map(r=>r.lon),y=a.map(r=>merc(r.lat));
+ X=(Math.max(...x)+Math.min(...x))/2;Y=(Math.max(...y)+Math.min(...y))/2;
+ z=Math.min(12,Math.log2(Math.max(1,Math.min((W-85)/(Math.max(...x)-Math.min(...x)||.02),(H-115)/(Math.max(...y)-Math.min(...y)||.02)))*360/256));
+ draw()
+}
+const scale=()=>256*2**z/360;
+function zoom(delta,x=W/2,y=H/2){let before=1/scale();z=Math.max(7,Math.min(17,z+delta));X+=(x-W/2)*(before-1/scale());Y-=(y-H/2)*(before-1/scale());draw()}
+$('plus').onclick=()=>zoom(1);$('minus').onclick=()=>zoom(-1);$('home').onclick=()=>{closeCard();fit()};
+function resize(){let d=devicePixelRatio||1;W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;ctx.setTransform(d,0,0,d,0,0);fit()}
+function basemap(u){
+ let level=Math.floor(z),n=2**level,size=u*360/n,ox=W/2-(180+X)*u,oy=H/2-(180-Y)*u;
+ for(let i=Math.floor(-ox/size);i<(W-ox)/size;i++)for(let j=Math.floor(-oy/size);j<(H-oy)/size;j++){
+ let url='https://tile.openstreetmap.org/'+level+'/'+i+'/'+j+'.png',img=tiles.get(url);
+ if(!img){img=new Image();tiles.set(url,img);img.onload=()=>requestAnimationFrame(draw);img.onerror=()=>{if($('osm').checked){$('osm').checked=false;tell('Không tải được OSM. Đang dùng bản đồ địa giới.');draw()}};img.src=url;if(tiles.size>220)tiles.delete(tiles.keys().next().value)}
+ if(img.naturalWidth)ctx.drawImage(img,ox+size*i,oy+size*j,size+.6,size+.6)
+ }}
+function draw(){
+ if(!W||!rows)return;
+ const u=scale(),px=x=>W/2+(x-X)*u,py=y=>H/2+(Y-merc(y))*u;
+ ctx.clearRect(0,0,W,H);let osm=$('osm').checked;
+ if(osm)basemap(u);
+ ctx.lineWidth=.9;ctx.strokeStyle=osm?'#317a7266':'#afcaba';
+ for(let [name,polys] of districts){
+ let on=$('ward').value===name||selected?.ward.split(' / ').includes(name);
+ ctx.fillStyle=on?'#eab54760':osm?'transparent':'#edf2df';
+ for(let ring of polys){ctx.beginPath();for(let i=0;i<ring.length;i+=2)ctx.lineTo(px(105+ring[i]/10000),py(9+ring[i+1]/10000));ctx.closePath();ctx.fill();ctx.stroke()}
+ }
+ ctx.textAlign='center';ctx.textBaseline='middle';
+ if(!osm){ctx.fillStyle='#618780';ctx.font='600 12px system-ui';
+ for(let [s,x,y] of [['VĨNH LONG',105.976,10.22],['BẾN TRE',106.375,10.235],['TRÀ VINH',106.325,9.93],['B I Ể N   Đ Ô N G',106.78,9.65],['Ba Tri',106.59,10.04],['Duyên Hải',106.49,9.64]])if(z<10.5)ctx.fillText(s,px(x),py(y))}
+ for(let [k,x,y] of sites)if($(k===344?'culture':'aqua').checked){ctx.fillStyle=k===344?'#a43882':'#3264ce';ctx.beginPath();ctx.arc(px(x),py(y),3,0,7);ctx.fill()}
+ hits=[];
+ for(let r of rows){let x=px(r.lon),y=py(r.lat);if(x< -20||x>W+20||y< -20||y>H+20)continue;
+ let h=hits.find(t=>Math.hypot(x-t.x,y-t.y)<(z<15?29:16)&&r!==selected&&!t.a.includes(selected));
+ if(h){h.a.push(r)}else hits.push({x,y,a:[r]})}
+ let taken=hits.map(({x,y})=>[x-15,y-15,x+15,y+15]);
+ for(let {x,y,a} of hits){let r=a[0],group=a.length>1;
+ ctx.beginPath();ctx.fillStyle=group?'#183d46':r.area?'#b6610e':'#007b64';
+ if(!group&&r.area){ctx.moveTo(x,y-10);ctx.lineTo(x+10,y);ctx.lineTo(x,y+10);ctx.lineTo(x-10,y);ctx.closePath()}else ctx.arc(x,y,group?14:r===selected?11:8,0,7);
+ ctx.strokeStyle=r===selected?'#ffca59':'white';ctx.lineWidth=r===selected?4:2;ctx.fill();ctx.stroke();
+ if(group){ctx.fillStyle='white';ctx.font='bold 12px system-ui';ctx.fillText(a.length,x,y);continue}
+ if(!$('labels').checked)continue;
+ ctx.font='600 12px system-ui';let w=ctx.measureText(r.name).width+7;
+ for(let sign of [1,-1]){let tx=x+sign*(17+w/2),b=[tx-w/2,y-9,tx+w/2,y+9];if(b[0]<0||b[2]>W||taken.some(t=>t[0]<b[2]&&t[2]>b[0]&&t[1]<b[3]&&t[3]>b[1]))continue;
+ taken.push(b);ctx.strokeStyle='white';ctx.lineWidth=3;ctx.strokeText(r.name,tx,y);ctx.fillStyle='#143f39';ctx.fillText(r.name,tx,y);break}
+ }}
+for(let id of ['aqua','culture','labels','osm'])$(id).onchange=draw;
+let start;
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);start=[e.offsetX,e.offsetY,X,Y]};
+c.onpointermove=e=>{if(!start)return;X=start[2]-(e.offsetX-start[0])/scale();Y=start[3]+(e.offsetY-start[1])/scale();draw()};
+c.onpointercancel=()=>start=null;
+c.onpointerup=e=>{if(!start)return;let moved=Math.hypot(e.offsetX-start[0],e.offsetY-start[1]);start=null;if(moved>5)return;
+ let hit=hits.find(t=>Math.hypot(t.x-e.offsetX,t.y-e.offsetY)<16);
+ if(!hit){closeCard();draw()}else if(hit.a.length===1)openCard(hit.a[0]);else{X+=(hit.x-W/2)/scale();Y-=(hit.y-H/2)/scale();zoom(1.6)}};
+c.onwheel=e=>{e.preventDefault();zoom(-Math.sign(e.deltaY)*.55,e.offsetX,e.offsetY)};
+function closeCard(){selected=null;$('detail').hidden=true;document.querySelector('.active')?.classList.remove('active')}
+function openCard(r){
+ closeCard();selected=r;z=Math.max(z,11.2);X=r.lon+(W>740?165/scale():0);Y=merc(r.lat);draw();
+ let el=document.querySelector('[data-id="'+r.id+'"]');el?.classList.add('active');el?.scrollIntoView({block:'nearest'});
+ let d=$('detail');d.hidden=false;d.scrollTop=0;
+ let near=sites.filter(([k,x,y])=>Math.hypot((x-r.lon)*109.6,(y-r.lat)*111.2)<=3),heritage=near.filter(t=>t[0]===344).length;
+ d.innerHTML='<button id="close" aria-label="Đóng">×</button><span class="tag '+(r.area?'warn':'')+'">#'+idstr(r)+' · '+(r.area?'Mốc khu vực, chưa định vị cồn':'Tọa độ địa danh')+'</span><h2>'+esc(r.name)+'</h2>'+esc(r.ward||'Chưa xác định xã')+' · '+esc(r.river)+'<p class="muted">'+(r.area?'Mốc tham khảo':'Vĩ độ, kinh độ')+' · '+r.lat+', '+r.lon+'</p><div class="grid"><div>Diện tích (ha)<strong>'+fmt(r.ha)+'</strong></div><div>Dân số (người)<strong>'+fmt(r.pop)+'</strong></div></div><small>Số ước chừng theo từng nguồn, khác thời điểm.</small><p><b>Du lịch</b><br>'+esc(r.tour||'Chưa có dữ liệu')+'</p><p><b>Thủy sản</b><br>'+esc(r.fish||'Chưa có dữ liệu')+'</p><p>'+esc(r.note)+'</p>'+(r.area?'':'<p class="muted">Trong bán kính 3 km, lớp Template có '+heritage+' điểm di tích và '+(near.length-heritage)+' điểm thủy sản. Các điểm có thể ở ngoài cồn.</p>')+'<div class="flex">'+r.urls.map((url,i)=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+(i+1)+'. '+esc(new URL(url).hostname)+'</a>').join(' ')+'</div><p><button class="gold" id="edit">Bổ sung hồ sơ</button></p>';
+ $('close').onclick=()=>{closeCard();draw()};$('edit').onclick=()=>edit(r)
+}
+function dialog(title,body){modal.innerHTML='<button class="x" aria-label="Đóng">×</button><h2>'+title+'</h2>'+body;modal.querySelector('.x').onclick=()=>modal.close();modal.showModal()}
+function edit(r){
+ const fields={name:'Tên',ward:'Xã, phường (ngăn bằng dấu / có khoảng trắng hai bên)',river:'Sông hoặc vùng',lat:'Vĩ độ',lon:'Kinh độ',ha:'Diện tích (ha)',pop:'Dân số (người)',tour:'Du lịch',fish:'Thủy sản',note:'Ghi chú, thời điểm và căn cứ'};
+ dialog('Hiệu chỉnh #'+idstr(r),'<p>Chỉ lưu trên trình duyệt này. Xuất dữ liệu để chuyển sang máy khác hoặc cập nhật GitHub.</p><form>'+Object.entries(fields).map(([k,v])=>'<label>'+v+'<input name="'+k+'" '+({lat:'required type=number step=any min=9 max=11',lon:'required type=number step=any min=105 max=107',ha:'type=number min=0 step=any',pop:'type=number min=0',name:'required',river:'required'}[k]||'')+' value="'+esc(r[k])+'"></label>').join('')+'<label><input type=checkbox name=area '+(r.area?'checked':'')+'> Chỉ là mốc khu vực</label><label>Liên kết nguồn, mỗi dòng một URL<textarea rows=4 name=urls>'+esc(r.urls.join('\n'))+'</textarea></label><button class="gold">Lưu trên máy</button></form>');
+ modal.querySelector('form').onsubmit=e=>{
+ e.preventDefault();let data=Object.fromEntries(new FormData(e.target));data.area=!!data.area;
+ for(let k of ['lat','lon','ha','pop'])data[k]=data[k]===''?null:+data[k];
+ data.urls=data.urls.split(/\s+/).filter(Boolean);
+ if(data.urls.some(url=>!/^https?:\/\//i.test(url)||!URL.canParse(url)))return alert('Hãy kiểm tra liên kết nguồn.');
+ edits[r.id]={...r,...data};let saved=true;try{localStorage.setItem(key,JSON.stringify(edits))}catch{saved=false}
+ modal.close();$('river').innerHTML='<option value="">Tất cả sông</option>';options('river',all.map(x=>(edits[x.id]||x).river));$('q').value=$('status').value='';init();openCard(edits[r.id]);tell(saved?'Đã lưu trên trình duyệt':'Chỉ lưu trong phiên này. Hãy xuất ngay.')
+ }}
+$('info').onclick=()=>dialog('Phạm vi rà soát','<p><a href="'+inventory[0].urls[1]+'" target="_blank" rel="noopener">Báo Vĩnh Long</a> ghi nhận 77 cồn tự nhiên ở 33 xã, phường. Chưa có phụ lục để đối chiếu từng tên. Các mã trên bản đồ do dự án đặt. Một số tên có thể trùng, đã liền bờ hoặc nằm ngoài danh mục.</p><p>Điểm tròn lấy từ danh mục địa danh hoặc bản đồ tham khảo. Hình thoi chỉ vị trí lân cận. Số trong vòng tròn đậm là số hồ sơ trong cụm. Bấm để phóng to.</p><p>Đối chiếu tên xã theo địa giới 2025 của Template. Bản đồ đã giản lược. Các mốc tọa độ cũ quy đổi từ độ, phút, giây, chưa hiệu chỉnh sai khác hệ quy chiếu. Không dùng để dẫn đường hay xác định ranh đất.</p><p>Điểm thủy sản gồm nuôi lồng bè, nuôi cá tra và hợp tác xã. Lớp di tích và thủy sản chỉ bao phủ một phần tỉnh. Trường trống nghĩa là chưa rõ.</p><p>Long Ngo phát triển · <a href="https://github.com/netzerolabs/77con" target="_blank" rel="noopener">Mã nguồn và phương pháp</a> · <a href="https://netzerolabs.github.io/Template/gallery.html" target="_blank" rel="noopener">Bộ mẫu WebGIS</a></p>');
+function download(name,content,type){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+$('output').onclick=()=>{
+ dialog('Xuất dữ liệu','<p>Bộ lọc đang chọn '+rows.length+' hồ sơ. GeoJSON chỉ đặt hình học cho điểm địa danh. Mốc khu vực lưu ở thuộc tính riêng, với hình học trống.</p><div class="flex"><button id="geo">GeoJSON</button><button id="csv">CSV cho Excel</button></div><p>Để cập nhật kho mã, tải toàn bộ 77 hồ sơ và thay tệp data.js trên GitHub sau khi kiểm tra.</p><button id="js">Tải data.js · 77 hồ sơ</button>');
+ let data=rows.map(({lat,lon,area,urls,...r})=>({...r,area,lat:area?null:lat,lon:area?null:lon,ref_lat:area?lat:null,ref_lon:area?lon:null,urls:urls.join(' ')}));
+ $('geo').onclick=()=>download('77con.geojson',JSON.stringify({type:'FeatureCollection',features:data.map(r=>({type:'Feature',properties:r,geometry:r.area?null:{type:'Point',coordinates:[r.lon,r.lat]}}))},null,2),'application/geo+json');
+ $('csv').onclick=()=>{let quote=x=>'"'+String(x??'').replace(/^(\s*[=@+\-])/,"'$1").replaceAll('"','""')+'"';download('77con.csv','\ufeff'+[Object.keys(data[0]||{}),...data.map(Object.values)].map(row=>row.map(quote).join(',')).join('\r\n'),'text/csv;charset=utf-8')};
+ $('js').onclick=()=>download('data.js','const inventory = '+JSON.stringify(all,null,2)+';\n','text/javascript')
+};
+$('river').innerHTML='<option value="">Tất cả sông</option>';options('river',inventory.map(r=>(edits[r.id]||r).river));
+init();new ResizeObserver(resize).observe(c);
